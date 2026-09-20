@@ -1,0 +1,16 @@
+version: "3.8"
+
+services:
+  drozy-reactjs:
+    build: .
+    image: ${DOCKER_USERNAME:-yourusername}/drozy-reactjs:latest
+    container_name: drozy-reactjs
+    restart: unless-stopped
+    ports:
+      - "${HOST_PORT:-3002}:80"
+    networks:
+      - tripl-network
+
+networks:
+  tripl-network:
+    driver: bridge
