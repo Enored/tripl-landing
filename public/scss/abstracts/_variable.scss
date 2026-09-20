@@ -1,0 +1,53 @@
+// settings
+$font-main: "Manrope", sans-serif;
+$font-main2: "Mulish", sans-serif;
+$font-brand: "Feather Bold", "Manrope", sans-serif;
+$fontIcon: "icomoon";
+
+:root {
+    --Black: #000000;
+    --White: #ffffff;
+    --White-light: #ffffff;
+    --Primary: #1688e8;
+    --Secondary: #4e5052;
+    --Secondary2: #a0a0a0;
+    --On-surface: #0d1b2a;
+    --Surface: #f2f8ff;
+    --Surface-light: #f2f8ff;
+    --Surface-2: rgba(242, 248, 255, 0.6);
+    --Surface-2-light: rgba(242, 248, 255, 0.6);
+    --Line: #e3ecf7;
+    --Line-2: #d3e1f0;
+    --Line-dark: rgba(255, 255, 255, 0.1);
+    --Bg-color-1: #0b2a4a4d;
+
+    /* TRIPL brand accents — used surgically, not cascaded through existing tokens */
+    --Lime: #dfff00;
+    --Ink: #0b2a4a;
+    --Ink-deep: #071b30;
+    --Sky: #43a5f5;
+    --Accent-Green: #22c55e;
+
+    /* Compact enterprise density ≈ 75–80% browser-zoom feel at 100% zoom.
+       Applied through type/space/component tokens — never browser zoom. */
+    --density-type: 0.78;
+    --density-space: 0.75;
+    --density-comp: 0.76;
+}
+
+@media (max-width: 1199px) {
+    :root {
+        --density-type: 0.82;
+        --density-space: 0.8;
+        --density-comp: 0.82;
+    }
+}
+
+@media (max-width: 767px) {
+    :root {
+        /* Keep density readable and tappable on phones */
+        --density-type: 0.9;
+        --density-space: 0.88;
+        --density-comp: 0.9;
+    }
+}

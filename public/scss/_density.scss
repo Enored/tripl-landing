@@ -1,0 +1,772 @@
+@use "./abstracts/index" as *;
+
+/* Compact enterprise density overrides
+   Scales layout spacing, type, and components while preserving breakpoints.
+-------------------------------------------------------------- */
+
+body {
+  font-size: calc(15px * var(--density-type));
+  line-height: calc(24px * var(--density-type));
+}
+
+/* Typography */
+h1,
+.h1 {
+  font-size: calc(56px * var(--density-type));
+  line-height: calc(68px * var(--density-type));
+}
+
+h2,
+.h2 {
+  font-size: calc(44px * var(--density-type));
+  line-height: calc(55px * var(--density-type));
+}
+
+h3,
+.h3 {
+  font-size: calc(36px * var(--density-type));
+  line-height: calc(48px * var(--density-type));
+}
+
+h4,
+.h4 {
+  font-size: calc(30px * var(--density-type));
+  line-height: calc(42px * var(--density-type));
+}
+
+h5,
+.h5 {
+  font-size: calc(24px * var(--density-type));
+  line-height: calc(32px * var(--density-type));
+}
+
+h6,
+.h6 {
+  font-size: calc(18px * var(--density-type));
+  line-height: calc(24px * var(--density-type));
+}
+
+.text-display-1 {
+  font-size: calc(80px * var(--density-type));
+  line-height: calc(88px * var(--density-type));
+}
+
+.text-display-2 {
+  font-size: calc(44px * var(--density-type));
+  line-height: calc(56px * var(--density-type));
+}
+
+.text-title {
+  font-size: calc(16px * var(--density-type));
+  line-height: calc(24px * var(--density-type));
+}
+
+.text-body-1 {
+  font-size: calc(16px * var(--density-type));
+  line-height: calc(26px * var(--density-type));
+}
+
+.text-body-2 {
+  font-size: calc(18px * var(--density-type));
+  line-height: calc(30px * var(--density-type));
+}
+
+.text-body-3 {
+  font-size: calc(22px * var(--density-type));
+  line-height: calc(30px * var(--density-type));
+}
+
+.text-caption-1 {
+  font-size: calc(14px * var(--density-type));
+  line-height: calc(22px * var(--density-type));
+}
+
+.text-caption-2 {
+  font-size: calc(12px * var(--density-type));
+  line-height: calc(16px * var(--density-type));
+}
+
+p {
+  font-size: calc(18px * var(--density-type));
+  line-height: calc(30px * var(--density-type));
+
+  @include res(md) {
+    font-size: calc(16px * var(--density-type));
+    line-height: calc(26px * var(--density-type));
+  }
+}
+
+/* Containers & gutters */
+.tf-container {
+  max-width: 1830px;
+  padding-left: calc(12px * var(--density-space) + 6px);
+  padding-right: calc(12px * var(--density-space) + 6px);
+
+  &.w-xl {
+    max-width: 1480px;
+  }
+
+  &.w-xxl {
+    max-width: 1640px;
+  }
+}
+
+.row {
+  margin-right: calc(-15px * var(--density-space)) !important;
+  margin-left: calc(-15px * var(--density-space)) !important;
+
+  > * {
+    padding-left: calc(15px * var(--density-space)) !important;
+    padding-right: calc(15px * var(--density-space)) !important;
+  }
+}
+
+/* Grid density */
+.tf-grid-layout {
+  --spacing: calc(30px * var(--density-space));
+
+  &.gap30 {
+    gap: calc(30px * var(--density-space));
+  }
+}
+
+.tf-grid-layout-2 {
+  gap: calc(15px * var(--density-space));
+}
+
+/* Utility gaps */
+.gap_2 {
+  gap: calc(2px * var(--density-space));
+}
+.gap_4 {
+  gap: calc(4px * var(--density-space));
+}
+.gap_5 {
+  gap: calc(5px * var(--density-space));
+}
+.gap_6 {
+  gap: calc(6px * var(--density-space));
+}
+.gap_7 {
+  gap: calc(7px * var(--density-space));
+}
+.gap_8 {
+  gap: calc(8px * var(--density-space));
+}
+.gap_9 {
+  gap: calc(9px * var(--density-space));
+}
+.gap_10 {
+  gap: calc(10px * var(--density-space));
+}
+.gap_11 {
+  gap: calc(11px * var(--density-space));
+}
+.gap_12 {
+  gap: calc(12px * var(--density-space));
+}
+.gap_13 {
+  gap: calc(13px * var(--density-space));
+}
+.gap_14 {
+  gap: calc(14px * var(--density-space));
+}
+.gap_15 {
+  gap: calc(15px * var(--density-space));
+}
+.gap_16 {
+  gap: calc(16px * var(--density-space));
+}
+.gap_17 {
+  gap: calc(17px * var(--density-space));
+}
+.gap_18 {
+  gap: calc(18px * var(--density-space));
+}
+.gap_19 {
+  gap: calc(19px * var(--density-space));
+}
+.gap_20 {
+  gap: calc(20px * var(--density-space));
+}
+
+/* Utility margins */
+.mt_22 {
+  margin-top: calc(22px * var(--density-space));
+}
+.mb_2 {
+  margin-bottom: calc(2px * var(--density-space));
+}
+.mb_4 {
+  margin-bottom: calc(4px * var(--density-space));
+}
+.mb_8 {
+  margin-bottom: calc(8px * var(--density-space));
+}
+.mb_10 {
+  margin-bottom: calc(10px * var(--density-space));
+}
+.mb_11 {
+  margin-bottom: calc(11px * var(--density-space));
+}
+.mb_12 {
+  margin-bottom: calc(12px * var(--density-space));
+}
+.mb_16 {
+  margin-bottom: calc(16px * var(--density-space));
+}
+.mb_17 {
+  margin-bottom: calc(17px * var(--density-space));
+}
+.mb_20 {
+  margin-bottom: calc(20px * var(--density-space));
+}
+.mb_22 {
+  margin-bottom: calc(22px * var(--density-space));
+}
+.mb_24 {
+  margin-bottom: calc(24px * var(--density-space));
+}
+.mb_26 {
+  margin-bottom: calc(26px * var(--density-space));
+}
+.mb_27 {
+  margin-bottom: calc(27px * var(--density-space));
+}
+.mb_28 {
+  margin-bottom: calc(28px * var(--density-space));
+}
+.mb_30 {
+  margin-bottom: calc(30px * var(--density-space));
+}
+.mb_32 {
+  margin-bottom: calc(32px * var(--density-space));
+}
+.mb_40 {
+  margin-bottom: calc(40px * var(--density-space));
+}
+
+/* Section vertical rhythm */
+.tf-spacing-1 {
+  padding-top: calc(80px * var(--density-space));
+  padding-bottom: calc(80px * var(--density-space));
+}
+
+.tf-spacing-2 {
+  padding-top: calc(80px * var(--density-space));
+  padding-bottom: calc(107px * var(--density-space));
+}
+
+.tf-spacing-3 {
+  padding-top: calc(80px * var(--density-space));
+  padding-bottom: calc(77px * var(--density-space));
+}
+
+.tf-spacing-4 {
+  padding-top: calc(60px * var(--density-space));
+  padding-bottom: calc(85px * var(--density-space));
+}
+
+.tf-spacing-5 {
+  padding-top: calc(81px * var(--density-space));
+  padding-bottom: calc(81px * var(--density-space));
+}
+
+.tf-spacing-6 {
+  padding-top: calc(80px * var(--density-space));
+  padding-bottom: calc(83px * var(--density-space));
+}
+
+.tf-spacing-8 {
+  padding-top: calc(81px * var(--density-space));
+  padding-bottom: calc(57px * var(--density-space));
+}
+
+@include res(md) {
+  .tf-spacing-1,
+  .tf-spacing-2,
+  .tf-spacing-3,
+  .tf-spacing-4,
+  .tf-spacing-5,
+  .tf-spacing-6 {
+    padding-top: calc(50px * var(--density-space));
+    padding-bottom: calc(50px * var(--density-space));
+  }
+}
+
+/* Page titles / heroes */
+.page-title {
+  &.style-default {
+    padding: calc(80px * var(--density-space)) 0 calc(60px * var(--density-space));
+
+    .tag {
+      padding: calc(2px * var(--density-comp)) calc(12px * var(--density-comp));
+    }
+
+    @include res(md) {
+      padding: calc(50px * var(--density-space)) 0;
+    }
+  }
+
+  &.style-1 {
+    padding-top: calc(80px * var(--density-space));
+    padding-bottom: calc(80px * var(--density-space));
+
+    .heading-title {
+      margin-bottom: calc(80px * var(--density-space));
+    }
+  }
+
+  &.homepage-1 {
+    padding-top: calc(60px * var(--density-space));
+
+    .wrap-feature {
+      margin-bottom: calc(18px * var(--density-space));
+    }
+  }
+
+  &.homepage-2 {
+    padding-top: calc(59px * var(--density-space));
+    padding-bottom: calc(80px * var(--density-space));
+
+    .wrap-tag-categories {
+      margin-bottom: calc(40px * var(--density-space));
+    }
+
+    @include res(lg) {
+      .row {
+        gap: calc(40px * var(--density-space));
+      }
+    }
+
+    @include res(md) {
+      padding-top: calc(40px * var(--density-space));
+      padding-bottom: calc(40px * var(--density-space));
+
+      .wrap-tag-categories {
+        margin-bottom: calc(20px * var(--density-space));
+      }
+    }
+  }
+}
+
+/* Feature / blog card density */
+.feature-post-item {
+  .wrap-tag {
+    top: calc(20.5px * var(--density-comp));
+    left: calc(20px * var(--density-comp));
+    right: calc(20px * var(--density-comp));
+    gap: calc(4px * var(--density-space)) calc(12px * var(--density-space));
+  }
+
+  .tag {
+    height: calc(32px * var(--density-comp));
+    padding: 0 calc(16px * var(--density-comp));
+    font-size: calc(12px * var(--density-type));
+
+    i {
+      font-size: calc(16px * var(--density-type));
+    }
+
+    &.time {
+      padding: 0 calc(12px * var(--density-comp));
+    }
+  }
+
+  .video_btn_play {
+    left: calc(20px * var(--density-comp));
+    bottom: calc(20px * var(--density-comp));
+    height: calc(48px * var(--density-comp));
+    width: calc(48px * var(--density-comp));
+    font-size: calc(20px * var(--density-type));
+  }
+}
+
+.heading-section {
+  margin-bottom: calc(32px * var(--density-space));
+}
+
+.list-features-post,
+.grid-features-post,
+.wrap-blog,
+.related-post {
+  row-gap: calc(40px * var(--density-space));
+  gap: calc(30px * var(--density-space));
+}
+
+/* Widget / sidebar / card surfaces */
+.sidebar {
+  margin-top: calc(40px * var(--density-space));
+
+  &__title {
+    margin-bottom: calc(20px * var(--density-space));
+  }
+
+  &__item {
+    &:not(:last-child) {
+      padding-bottom: calc(32px * var(--density-space));
+      margin-bottom: calc(32px * var(--density-space));
+    }
+  }
+
+  .form-search {
+    margin-bottom: calc(32px * var(--density-space));
+  }
+}
+
+.widget,
+.sidebar .widget,
+.wg-box,
+.box-sidebar {
+  padding: calc(28px * var(--density-comp));
+  gap: calc(24px * var(--density-space));
+}
+
+.tf-article-navigation {
+  margin-bottom: calc(40px * var(--density-space));
+}
+
+.mode-check {
+  gap: calc(9px * var(--density-space));
+
+  .label {
+    font-size: calc(16px * var(--density-type));
+    line-height: calc(26px * var(--density-type));
+  }
+
+  .toggle {
+    width: calc(52px * var(--density-comp));
+    height: calc(28px * var(--density-comp));
+  }
+
+  .toggle-button {
+    width: calc(20px * var(--density-comp));
+    height: calc(20px * var(--density-comp));
+  }
+}
+
+/* Header / chrome */
+.topbar {
+  padding-top: calc(35px * var(--density-comp));
+  padding-bottom: calc(35px * var(--density-comp));
+
+  .wrap {
+    gap: calc(34px * var(--density-space));
+  }
+
+  &.style-1 {
+    .wrap {
+      gap: calc(43px * var(--density-space));
+    }
+
+    .topbar-inner {
+      gap: calc(40px * var(--density-space));
+    }
+  }
+}
+
+.header-menu {
+  .btn-find {
+    font-size: calc(24px * var(--density-type));
+  }
+
+  &.style-1 {
+    .header-left {
+      gap: calc(30px * var(--density-space));
+    }
+
+    .header-right {
+      gap: calc(42px * var(--density-space));
+    }
+
+    .main-menu .navigation > li {
+      padding: calc(47px * var(--density-comp)) 0;
+    }
+
+    .site-logo {
+      padding: calc(24px * var(--density-comp)) 0;
+    }
+  }
+
+  &.style-default .main-menu .navigation > li {
+    padding: calc(27px * var(--density-comp)) 0;
+  }
+}
+
+.main-menu .navigation > li {
+  padding: calc(16px * var(--density-comp)) 0;
+}
+
+/* Footer */
+.footer {
+  .footer-item {
+    padding: calc(38px * var(--density-comp)) calc(30px * var(--density-space))
+      calc(40px * var(--density-comp));
+  }
+
+  .footer-bottom {
+    padding: calc(13px * var(--density-comp)) calc(60px * var(--density-space));
+  }
+
+  .list {
+    --spacing-list: calc(25px * var(--density-space));
+  }
+
+  @include res(xxl, min) {
+    .footer-item {
+      padding: calc(38px * var(--density-comp)) calc(60px * var(--density-space))
+        calc(40px * var(--density-comp));
+    }
+  }
+
+  @include res(md) {
+    .footer-content {
+      gap: calc(30px * var(--density-space));
+    }
+  }
+}
+
+/* Buttons / interactive controls */
+.tf-btn {
+  height: calc(44px * var(--density-comp));
+  font-size: calc(16px * var(--density-type));
+  padding: 0 calc(32px * var(--density-comp));
+  gap: calc(8px * var(--density-space));
+
+  @include res(md, min) {
+    height: calc(50px * var(--density-comp));
+  }
+
+  @include res(md) {
+    padding: 0 calc(16px * var(--density-comp));
+    height: calc(36px * var(--density-comp));
+  }
+}
+
+/* Forms */
+form {
+  textarea,
+  input[type="text"],
+  input[type="password"],
+  input[type="email"],
+  input[type="url"],
+  input[type="search"],
+  input[type="tel"],
+  input[type="number"] {
+    padding: calc(10px * var(--density-comp)) calc(14px * var(--density-comp));
+    font-size: calc(16px * var(--density-type));
+    line-height: calc(26px * var(--density-type));
+
+    @include res(md, min) {
+      height: calc(50px * var(--density-comp));
+    }
+  }
+
+  textarea {
+    height: calc(100px * var(--density-comp));
+    padding: calc(10px * var(--density-comp)) calc(19px * var(--density-comp));
+  }
+}
+
+.form-search {
+  fieldset input {
+    height: calc(50px * var(--density-comp));
+  }
+
+  .tf-btn {
+    height: calc(36px * var(--density-comp));
+  }
+
+  @include res(md, min) {
+    fieldset input {
+      height: calc(60px * var(--density-comp));
+    }
+
+    .tf-btn {
+      height: calc(44px * var(--density-comp));
+    }
+  }
+}
+
+/* Cards / feature media breathing room */
+.blog-single-image {
+  max-height: calc(500px * var(--density-comp));
+}
+
+.tfSubscribeMsg.active {
+  margin-top: calc(10px * var(--density-space));
+  margin-bottom: calc(10px * var(--density-space));
+}
+
+/* Section blocks with large hardcoded whitespace */
+.section-categories,
+.section-instagram,
+.section-about,
+.wrap-categories,
+.wrap-instagram {
+  padding-top: calc(60px * var(--density-space));
+  padding-bottom: calc(60px * var(--density-space));
+}
+
+.meta-feature {
+  gap: calc(8px * var(--density-space)) calc(16px * var(--density-space));
+}
+
+.user-post {
+  gap: calc(16px * var(--density-space));
+}
+
+/* Responsive type scale (match template breakpoints, then densify) */
+@include res(xl) {
+  h1,
+  .h1 {
+    font-size: calc(46px * var(--density-type));
+    line-height: calc(54px * var(--density-type));
+  }
+
+  h2,
+  .h2 {
+    font-size: calc(36px * var(--density-type));
+    line-height: calc(44px * var(--density-type));
+  }
+
+  h3,
+  .h3 {
+    font-size: calc(30px * var(--density-type));
+    line-height: calc(38px * var(--density-type));
+  }
+
+  h4,
+  .h4 {
+    font-size: calc(27px * var(--density-type));
+    line-height: calc(35px * var(--density-type));
+  }
+
+  .text-display-1 {
+    font-size: calc(66px * var(--density-type));
+    line-height: calc(74px * var(--density-type));
+  }
+
+  .text-display-2 {
+    font-size: calc(36px * var(--density-type));
+    line-height: calc(44px * var(--density-type));
+  }
+}
+
+@include res(lg) {
+  h1,
+  .h1 {
+    font-size: calc(38px * var(--density-type));
+    line-height: calc(46px * var(--density-type));
+  }
+
+  h2,
+  .h2 {
+    font-size: calc(30px * var(--density-type));
+    line-height: calc(38px * var(--density-type));
+  }
+
+  h3,
+  .h3 {
+    font-size: calc(27px * var(--density-type));
+    line-height: calc(35px * var(--density-type));
+  }
+
+  h4,
+  .h4 {
+    font-size: calc(23px * var(--density-type));
+    line-height: calc(31px * var(--density-type));
+  }
+
+  h5,
+  .h5 {
+    font-size: calc(20px * var(--density-type));
+    line-height: calc(28px * var(--density-type));
+  }
+
+  .text-display-1 {
+    font-size: calc(55px * var(--density-type));
+    line-height: calc(63px * var(--density-type));
+  }
+
+  .text-display-2 {
+    font-size: calc(30px * var(--density-type));
+    line-height: calc(38px * var(--density-type));
+  }
+}
+
+@include res(md) {
+  h1,
+  .h1 {
+    font-size: calc(31px * var(--density-type));
+    line-height: calc(39px * var(--density-type));
+  }
+
+  h2,
+  .h2 {
+    font-size: calc(25px * var(--density-type));
+    line-height: calc(33px * var(--density-type));
+  }
+
+  h3,
+  .h3 {
+    font-size: calc(23px * var(--density-type));
+    line-height: calc(31px * var(--density-type));
+  }
+
+  h4,
+  .h4 {
+    font-size: calc(20px * var(--density-type));
+    line-height: calc(28px * var(--density-type));
+  }
+
+  h5,
+  .h5 {
+    font-size: calc(18px * var(--density-type));
+    line-height: calc(26px * var(--density-type));
+  }
+
+  h6,
+  .h6 {
+    font-size: calc(15px * var(--density-type));
+    line-height: calc(23px * var(--density-type));
+  }
+
+  .text-display-1 {
+    font-size: calc(45px * var(--density-type));
+    line-height: calc(53px * var(--density-type));
+  }
+
+  .text-display-2 {
+    font-size: calc(30px * var(--density-type));
+    line-height: calc(38px * var(--density-type));
+  }
+
+  .text-body-1 {
+    font-size: calc(13px * var(--density-type));
+    line-height: calc(21px * var(--density-type));
+  }
+
+  .text-body-2 {
+    font-size: calc(15px * var(--density-type));
+    line-height: calc(23px * var(--density-type));
+  }
+
+  .text-body-3 {
+    font-size: calc(18px * var(--density-type));
+    line-height: calc(26px * var(--density-type));
+  }
+}
+
+@include res(sm) {
+  h6,
+  .h6 {
+    font-size: calc(13px * var(--density-type));
+    line-height: calc(21px * var(--density-type));
+  }
+
+  .text-title {
+    font-size: calc(14px * var(--density-type));
+    line-height: calc(22px * var(--density-type));
+  }
+}

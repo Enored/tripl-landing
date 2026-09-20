@@ -1,0 +1,49 @@
+import MetaComponent from "@/components/common/MetaComponent";
+import Footer1 from "@/components/footers/Footer1";
+import Header3 from "@/components/headers/Header3";
+import SidebarMenu from "@/components/headers/SidebarMenu";
+import About from "@/components/homes/home-3/About";
+import Categories from "@/components/homes/home-3/Categories";
+import EditorsPic from "@/components/homes/home-3/EditorsPic";
+import Hero from "@/components/homes/home-3/Hero";
+import HighlightBlogs from "@/components/homes/home-3/HighlightBlogs";
+import HirePopup from "@/components/homes/home-3/HirePopup";
+import InstagramPosts from "@/components/homes/home-3/InstagramPosts";
+import LatestBlogs from "@/components/homes/home-3/LatestBlogs";
+import PopularBlogs from "@/components/homes/home-3/PopularBlogs";
+
+const metadata = {
+  title: "Home 03 || TRIPL — Sri Lanka Travel",
+  description: "TRIPL — curated and custom travel journeys through Sri Lanka.",
+};
+export default function Homepage3() {
+  return (
+    <>
+      {" "}
+      <MetaComponent meta={metadata} />
+      <div className="main-content style-1">
+        <div className="wrap-main-blog position-relative section-onepage">
+          <SidebarMenu />
+          <div className="content-inner">
+            <Header3 />
+            <About />
+            <Hero />
+            <div id="blog" className="section">
+              <LatestBlogs />
+              <Categories />
+              <EditorsPic />
+              <PopularBlogs />
+              <HighlightBlogs />
+            </div>
+            <InstagramPosts />
+            <Footer1
+              parentClass="tf-container w-xl tf-spacing-8 pt-0"
+              type={3}
+            />
+          </div>
+        </div>
+      </div>
+      <HirePopup />
+    </>
+  );
+}
