@@ -1,19 +1,45 @@
 @use "../abstracts/index" as *;
 
 .footer {
-  border-radius: 6px;
+  border-radius: 15px;
   border: 1px solid var(--Line);
+
+  .footer-heading,
+  .footer-title,
+  h6.footer-heading,
+  h6.footer-title {
+    font-size: 17px;
+    line-height: 24px;
+  }
+
+  .footer-about .text-caption-1 {
+    font-size: 12.5px;
+    line-height: 20px;
+  }
+
+  .footer-menu-list {
+
+    .text-caption-1,
+    .link {
+      font-size: 12.5px;
+      line-height: 20px;
+    }
+  }
+
   .footer-body {
     display: flex;
     justify-content: space-between;
   }
+
   .footer-item {
     padding: 38px 30px 40px;
   }
+
   .footer-about,
   .footer-newsletter {
     flex: 11%;
   }
+
   .footer-content {
     display: flex;
     justify-content: space-between;
@@ -28,15 +54,19 @@
       text-decoration: underline;
     }
   }
+
   .footer-bottom {
     padding: 13px 60px;
     border-top: 1px solid var(--Line);
   }
+
   .list {
     --spacing-list: 25px;
     gap: var(--spacing-list);
+
     li {
       position: relative;
+
       &:not(:last-child) {
         &::before {
           position: absolute;
@@ -51,56 +81,69 @@
       }
     }
   }
+
   @include res(md, min) {
     .footer-col-block {
       max-width: 140px;
       width: 100%;
     }
   }
+
   @include res(xxl, min) {
     .footer-item {
       padding: 38px 60px 40px;
     }
+
     .footer-content {
       flex: 19.6%;
     }
   }
+
   @include res(lg) {
     .footer-body {
       flex-direction: column;
     }
+
     .footer-content {
       border: unset;
     }
   }
+
   @include res(md) {
     .footer-content {
       flex-direction: column;
       gap: 30px;
     }
+
     .footer-top {
       gap: 12px;
     }
+
     .footer-body {
       padding-top: 20px;
       padding-bottom: 20px;
+
       .right {
         flex-direction: column;
         gap: 23px;
       }
     }
+
     .footer-top,
     .footer-top .content {
       flex-direction: column;
       align-items: flex-start !important;
     }
+
     .footer-menu-list {
       padding-top: 13px;
       padding-left: 12px;
     }
+
     .footer-heading-mobile {
       display: block;
       position: relative;
+
       &::after {
         position: absolute;
         content: "";
@@ -112,6 +155,7 @@
         background-color: var(--Secondary);
         transition: 0.25s ease-in-out;
       }
+
       &::before {
         position: absolute;
         content: "";
@@ -124,28 +168,35 @@
         transition: 0.25s ease-in-out;
       }
     }
+
     .footer-col-block {
       width: 100%;
+
       .tf-collapse-content {
         display: none;
       }
+
       .footer-heading {
         margin-bottom: 0 !important;
       }
+
       &.open {
         .footer-heading-mobile {
           &::before {
             opacity: 0;
           }
+
           &::after {
             transform: translate(0%, -50%) rotate(180deg);
           }
         }
       }
+
       .tf-collapse-content {
         display: none;
       }
     }
+
     .footer-about,
     .footer-content,
     .footer-newsletter,
@@ -153,6 +204,7 @@
       padding: 20px 15px;
     }
   }
+
   @include res(sm) {
     .footer-bottom {
       flex-direction: column;
@@ -160,37 +212,46 @@
       gap: 12px;
       padding-bottom: 24px;
     }
+
     .list {
       --spacing-list: 12px;
     }
+
     .footer-heading {
-      font-size: 18px;
-      line-height: 26px;
+      font-size: 17px;
+      line-height: 24px;
     }
   }
+
   &.style-1 {
+
     .footer-about,
     .footer-newsletter {
       flex: 11.4%;
     }
+
     .footer-content {
       flex: 7.6%;
     }
   }
+
   &.style-2 {
     .footer-about {
       flex: 10%;
     }
+
     @include res(xl, min) {
       .footer-item {
         padding: 40px 60px 40px;
       }
+
       .footer-content {
         border: none;
         flex: 21.6%;
         border-left: 1px solid var(--Line);
       }
     }
+
     @include res(xxxl, min) {
       .footer-content {
         padding: 38px 60px 42px 146px;

@@ -56,8 +56,8 @@ export default function Header1() {
                 className="tf-btn style-2 btn-switch-text animate-hover-btn md-hide"
               >
                 <span>
-                  <span className="btn-double-text" data-text="Let's Talk!">
-                    Let's Talk!
+                  <span className="btn-double-text" data-text="Let's talk!">
+                    Let's talk!
                   </span>
                 </span>
               </Link>

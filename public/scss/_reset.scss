@@ -210,6 +210,9 @@ textarea {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
+}
+
+body {
   overflow-x: hidden;
   overflow-y: auto;
 }
@@ -959,8 +962,8 @@ a {
   width: 100%;
   margin-left: auto;
   margin-right: auto;
-  padding-left: 15px;
-  padding-right: 15px;
+  padding-left: 20px;
+  padding-right: 20px;
 
   &.w-xl {
     max-width: 1440px;
@@ -1407,6 +1410,11 @@ a {
   override-colors: 0 #ffffff;
 }
 
+@font-palette-values --tripl-ink {
+  font-family: "Feather Bold";
+  override-colors: 0 #0d1b2a;
+}
+
 .site-logo {
   max-width: none;
   display: inline-flex;
@@ -1420,7 +1428,7 @@ a {
   .brand-logo {
     font-family: $font-brand;
     font-weight: 700;
-    font-size: calc(46px * var(--density-type, 1));
+    font-size: calc(56px * var(--density-type, 1));
     line-height: 1;
     letter-spacing: -0.02em;
     color: var(--Primary);
@@ -1589,7 +1597,7 @@ a {
     }
 
     .brand-logo {
-      font-size: calc(38px * var(--density-type, 1));
+      font-size: calc(46px * var(--density-type, 1));
     }
   }
 }

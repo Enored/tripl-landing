@@ -433,7 +433,8 @@
     height: 24px;
     padding: 0 12px;
     border-radius: 28px;
-    background-color: rgba(0, 0, 0, 0.2);
+    background-color: rgba(0, 0, 0, 0.3);
+    color: #ffffff;
     font-weight: 700;
     @include flex-center;
     gap: 4px;
@@ -441,6 +442,7 @@
     z-index: 4;
     i {
       font-size: 16px;
+      color: inherit;
     }
   }
   .content {
@@ -452,6 +454,13 @@
     padding: 24px 15px 40px;
     &__body {
       max-width: 780px;
+
+      h1,
+      h1 a {
+        font-family: $font-brand;
+        font-weight: 700;
+        font-palette: --tripl-white;
+      }
     }
   }
   .img-thumbs {
@@ -462,12 +471,12 @@
       content: "";
       background: linear-gradient(
         180deg,
-        rgba(4, 16, 31, 0) 0%,
-        rgba(4, 16, 31, 0.7) 66.1%,
-        rgba(4, 16, 31, 0.92) 100%
+        rgba(22, 136, 232, 0.12) 0%,
+        rgba(22, 136, 232, 0.72) 58%,
+        rgba(11, 42, 74, 0.94) 100%
       );
       inset: 0;
-      opacity: 0.6;
+      opacity: 0.92;
     }
     img {
       width: 100%;
@@ -501,6 +510,38 @@
             right: -15px;
           }
         }
+      }
+    }
+    .meta-feature--author {
+      .meta-feature__date {
+        color: var(--Lime);
+      }
+
+      .meta-feature__author,
+      .meta-feature__author span,
+      .meta-feature__author a,
+      .meta-feature__author .link {
+        color: #ffffff;
+      }
+
+      li:not(:last-child)::after {
+        color: rgba(255, 255, 255, 0.45);
+      }
+    }
+
+    .meta-feature.interact {
+      .meta-feature__views,
+      .meta-feature__views i {
+        color: var(--Lime);
+      }
+
+      .meta-feature__comments,
+      .meta-feature__comments i {
+        color: #ffffff;
+      }
+
+      li:not(:last-child)::after {
+        color: rgba(255, 255, 255, 0.45);
       }
     }
     &.v2 {
@@ -665,8 +706,15 @@
 }
 
 .section-cta {
+  h1 {
+    font-family: $font-brand;
+    font-weight: 700;
+    font-palette: --tripl-ink;
+  }
+
   .tf-btn {
     margin-top: 24px;
+    border-radius: 999px;
   }
   @include res(md, min) {
     .tf-btn {
@@ -686,6 +734,9 @@
     h1,
     p {
       color: var(--White);
+    }
+    h1 {
+      font-palette: --tripl-white;
     }
     p {
       opacity: 0.75;

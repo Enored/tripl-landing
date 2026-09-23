@@ -37,7 +37,7 @@ export default function PopularBlogs() {
               spaceBetween: 40,
             },
             1200: {
-              slidesPerView: 5,
+              slidesPerView: 4,
               spaceBetween: 40,
             },
           }}
@@ -53,7 +53,7 @@ export default function PopularBlogs() {
         >
           {featurePosts2.map((post, index) => (
             <SwiperSlide className="swiper-slide" key={index}>
-              <BlogCard1 post={post} />
+              <BlogCard1 post={post} showDiscount />
             </SwiperSlide>
           ))}
           <div className="sw-dots sw-pagination-layout mt_22 justify-content-center d-flex d-md-none spd6" />

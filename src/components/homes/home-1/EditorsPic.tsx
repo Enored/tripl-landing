@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 
 import { largeFeaturePosts, listStylePosts } from "@/data/blogs";
 import { useCallback, useState } from "react";
+import NewsLetterForm from "@/components/common/NewsLetterForm";
 
 export default function EditorsPic() {
   const [openVideo, setOpenVideo] = useState(-1);
@@ -191,6 +192,30 @@ export default function EditorsPic() {
                 </div>
               </div>
             ))}
+            <div className="newsletter-item newsletter-item--featured d-flex flex-column justify-content-between">
+              <h4 className="mb_20">
+                Get new journeys and field notes in your inbox
+              </h4>
+              <div>
+                <NewsLetterForm />
+                <div className="box-fieldset-item d-flex">
+                  <fieldset className="d-flex gap_12">
+                    <input type="checkbox" className="tf-check" />
+                  </fieldset>
+                    <p className="text-body-1">
+                    By clicking the Subscribe button, you acknowledge that you
+                    have read and agree to our
+                    <a href="#" className="link">
+                      Privacy Policy
+                    </a>
+                    and
+                    <a href="#" className="link">
+                      Terms Of Use
+                    </a>
+                  </p>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </div>

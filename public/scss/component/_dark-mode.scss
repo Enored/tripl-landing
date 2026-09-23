@@ -68,4 +68,17 @@
             font-palette: --tripl-lime;
         }
     }
+
+    .heading-section {
+        h1,
+        h2,
+        h3,
+        .title {
+            font-palette: --tripl-white;
+        }
+    }
+
+    .section-cta h1 {
+        font-palette: --tripl-white;
+    }
 }

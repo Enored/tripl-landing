@@ -2,9 +2,13 @@ import type { BlogPost } from "@/types/blog-post";
 import { Link } from "react-router-dom";
 type BlogCardProps = {
   post: BlogPost;
+  showDiscount?: boolean;
 };
 
-export default function BlogCard1({ post }: BlogCardProps) {
+export default function BlogCard1({
+  post,
+  showDiscount = false,
+}: BlogCardProps) {
   return (
     <div className="feature-post-item style-default hover-image-translate">
       {post.imgSrc ? (
@@ -29,6 +33,17 @@ export default function BlogCard1({ post }: BlogCardProps) {
               <i className="icon-Timer" /> 4 Mins read
             </div>
           </div>
+          {showDiscount ? (
+            <>
+              <span className="tag tag--discount text-caption-2">
+                30% DISCOUNT
+              </span>
+              <span className="tag tag--price text-caption-2">
+                <s>$600</s>
+                <span>$450</span>
+              </span>
+            </>
+          ) : null}
           <Link to={`/single-post-1/${post.id}`} className="overlay-link" />
         </div>
       ) : (
@@ -44,11 +59,20 @@ export default function BlogCard1({ post }: BlogCardProps) {
             </a>
           </li>
         </ul>
-        <h5 className="title">
-          <Link to={`/single-post-1/${post.id}`} className="line-clamp-2 link">
-            {post.title}
+        <div className="title-row">
+          <h5 className="title">
+            <Link to={`/single-post-1/${post.id}`} className="line-clamp-2 link">
+              {post.title}
+            </Link>
+          </h5>
+          <Link
+            to={`/single-post-1/${post.id}`}
+            className="sw-button style-cycle title-row__btn"
+            aria-label={`Read ${post.title}`}
+          >
+            <i className="icon-CaretRight" />
           </Link>
-        </h5>
+        </div>
         {post.excerpt ? (
           <p className="text-body-1 line-clamp-2">{post.excerpt}</p>
         ) : (

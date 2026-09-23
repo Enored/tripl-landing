@@ -39,7 +39,7 @@ export const heroBanners = [
     author: "NADIA FERNANDO",
     views: "200 VIEWS",
     comments: "12 COMMENT",
-    title: "Sigiriya At Dawn: Climbing The Lion Rock",
+    title: "Climbing Sigiriya Rock at Dawn",
     excerpt:
       "Two hundred metres of granite, frescoes older than empires, and a view over the jungle that makes the climb worth every step.",
     showInteractions: true,
@@ -154,20 +154,6 @@ export const listStylePosts = [
     title: "Reading Yala: How To Actually Spot A Leopard",
     excerpt:
       "Tracker tips, the best entry gates, and why the early jeep always wins.",
-    hasVideo: false,
-  },
-  {
-    id: 17,
-    imgSrcSet: `
-      images/tripl/sri-lanka-hoppers.jpg 200w,
-      images/tripl/sri-lanka-food-rice-curry.jpg 400w`,
-    imgSrc: "/images/tripl/sri-lanka-hoppers.jpg",
-    category: "Food Flavours",
-    date: "January 18, 2025",
-    author: "Ruwan Jayasuriya",
-    title: "Six Dishes To Order Before You Leave Colombo",
-    excerpt:
-      "From kottu to string hoppers, a practical eating itinerary for a short layover.",
     hasVideo: false,
   },
 ];

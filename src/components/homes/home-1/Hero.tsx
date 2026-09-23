@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 
-import { featurePosts, heroBanners } from "@/data/blogs";
+import { heroBanners } from "@/data/blogs";
 import { Swiper, SwiperSlide } from "swiper/react";
 import {
   EffectCreative,
@@ -8,11 +8,11 @@ import {
   Pagination,
   Parallax,
 } from "swiper/modules";
-import Blogcard2 from "@/components/blog-cards/Blogcard2";
 export default function Hero() {
   return (
     <div className="page-title homepage-1 sw-layout">
       <div className="tf-container">
+        {/* Four feature blog cards under the navbar
         <Swiper
           className="swiper wrap-feature"
           spaceBetween={15}
@@ -48,6 +48,7 @@ export default function Hero() {
 
           <div className="sw-dots sw-pagination-layout mt_24 justify-content-center d-flex mt_22 spd3" />
         </Swiper>
+        */}
         <Swiper
           className="swiper sw-single animation-sl"
           modules={[EffectCreative, Parallax, Navigation, Pagination]}
@@ -105,10 +106,10 @@ export default function Hero() {
                     </div>
                   </div>
                   <div className="content__body">
-                    <div className="wrap-meta d-flex justify-content-between mb_16">
-                      <ul className="meta-feature fw-7 d-flex h6 text_white">
-                        <li>{banner.date}</li>
-                        <li>
+                    <div className="wrap-meta d-flex align-items-center mb_16">
+                      <ul className="meta-feature meta-feature--author fw-7 d-flex h6">
+                        <li className="meta-feature__date">{banner.date}</li>
+                        <li className="meta-feature__author">
                           <span>POST BY</span>
                           <a href="#" className="link">
                             {banner.author}
@@ -116,12 +117,12 @@ export default function Hero() {
                         </li>
                       </ul>
                       {banner.showInteractions && (
-                        <ul className="meta-feature interact fw-7 d-flex h6 text_white">
-                          <li>
+                        <ul className="meta-feature interact fw-7 d-flex h6">
+                          <li className="meta-feature__views">
                             <i className="icon-Eye" />
                             {banner.views}
                           </li>
-                          <li>
+                          <li className="meta-feature__comments">
                             <i className="icon-ChatsCircle" />
                             {banner.comments}
                           </li>

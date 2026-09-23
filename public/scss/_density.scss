@@ -99,8 +99,8 @@ p {
 /* Containers & gutters */
 .tf-container {
   max-width: 1830px;
-  padding-left: calc(12px * var(--density-space) + 6px);
-  padding-right: calc(12px * var(--density-space) + 6px);
+  padding-left: 20px;
+  padding-right: 20px;
 
   &.w-xl {
     max-width: 1480px;
@@ -318,10 +318,28 @@ p {
   }
 
   &.homepage-1 {
-    padding-top: calc(60px * var(--density-space));
+    padding-top: calc(24px * var(--density-space));
 
     .wrap-feature {
       margin-bottom: calc(18px * var(--density-space));
+    }
+
+    .hero-banner.style-default .img-thumbs {
+      height: 440px;
+
+      img {
+        height: 440px;
+      }
+    }
+
+    @include res(md) {
+      .hero-banner.style-default .img-thumbs {
+        height: 300px;
+
+        img {
+          height: 300px;
+        }
+      }
     }
   }
 
@@ -451,7 +469,7 @@ p {
   padding-bottom: calc(35px * var(--density-comp));
 
   .wrap {
-    gap: calc(34px * var(--density-space));
+    gap: 20px;
   }
 
   &.style-1 {
@@ -476,7 +494,7 @@ p {
     }
 
     .header-right {
-      gap: calc(42px * var(--density-space));
+      gap: 20px;
     }
 
     .main-menu .navigation > li {

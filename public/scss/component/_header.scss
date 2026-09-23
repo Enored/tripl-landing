@@ -16,29 +16,115 @@ header {
 
     .tf-social {
         color: #ffffff;
+
+        a {
+            color: inherit;
+            transition: color 0.3s ease, transform 0.3s ease;
+
+            &:hover {
+                color: var(--Lime);
+            }
+        }
     }
 
     .tf-btn {
+        height: 38px;
+        padding: 0 22px;
+        border-radius: 999px;
         background-color: #ffffff;
         color: var(--Primary);
+        font-size: 14px;
+        font-weight: 700;
+        line-height: 1;
+        box-shadow: none;
+        transition: background-color 0.3s ease, color 0.3s ease;
+
+        &:hover,
+        &.animate-hover-btn:hover {
+            background-color: var(--Lime);
+            color: #000000;
+            transform: none;
+            box-shadow: none;
+        }
     }
 
     .mode-check {
+        position: relative;
+        gap: 8px;
+        padding-right: 20px;
+
+        .label {
+            font-size: 14px;
+            font-weight: 500;
+            line-height: 1;
+            color: #ffffff;
+            transition: color 0.3s ease;
+        }
+
         .light,
         .dark {
             color: #ffffff;
         }
 
         .toggle {
-            border-color: #ffffff;
+            width: 46px;
+            height: 26px;
+            background-color: #ffffff;
+            border: none;
+            border-radius: 999px;
         }
 
         .toggle-button {
+            top: 3px;
+            left: 3px;
+            width: 20px;
+            height: 20px;
             background-color: var(--Primary);
+            box-shadow: 0 1px 2px rgba(11, 42, 74, 0.25);
+        }
+
+        .toggle.active .toggle-button {
+            transform: translateX(20px);
         }
 
         &::before {
-            background-color: rgba(255, 255, 255, 0.35);
+            position: absolute;
+            content: "";
+            width: 1px;
+            height: 18px;
+            right: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: rgba(255, 255, 255, 0.7);
+        }
+
+        &:hover {
+            .light,
+            .dark,
+            .label {
+                color: var(--Lime);
+            }
+
+            .toggle {
+                background-color: #ffffff;
+                border-color: transparent;
+            }
+
+            .toggle-button {
+                background-color: var(--Lime);
+            }
+
+            &::before {
+                background-color: var(--Lime);
+            }
+        }
+
+        @include res(md) {
+            padding-right: 0;
+
+            &::before {
+                display: none;
+            }
         }
     }
 }
@@ -46,24 +132,58 @@ header {
 .topbar {
     padding-top: 35px;
     padding-bottom: 35px;
+
+    .topbar-inner {
+        position: relative;
+    }
+
     .tf-social,
-    .wrap,
-    .site-logo {
+    .wrap {
         flex: 1;
     }
 
+    .site-logo {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        flex: none;
+        z-index: 2;
+        justify-content: center;
+    }
+
+    @include res(lg) {
+        .site-logo {
+            position: static;
+            left: auto;
+            top: auto;
+            transform: none;
+            margin-right: auto;
+            justify-content: flex-start;
+        }
+
+        .wrap {
+            flex: 0 0 auto;
+            margin-left: auto;
+        }
+    }
+
     .wrap {
-        gap: 34px;
+        gap: 20px;
+        align-items: center;
     }
     .mode-check {
         position: relative;
+        padding-right: 20px;
         &::before {
             position: absolute;
             content: "";
             width: 1px;
-            height: 20px;
-            right: -16px;
-            background-color: var(--Line-2);
+            height: 18px;
+            right: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: rgba(255, 255, 255, 0.7);
         }
     }
     @include res(md) {
@@ -77,16 +197,16 @@ header {
     @include res(lg, min) {
         .site-logo {
             text-align: center;
-            margin-left: 30px;
+            margin-left: 0;
         }
     }
     &.style-1 {
         border-bottom: 1px solid rgba(255, 255, 255, 0.22);
         .wrap {
-            gap: 43px;
+            gap: 20px;
         }
         .mode-check::before {
-            right: -21px;
+            right: 0;
         }
         .topbar-inner {
             gap: 40px;
@@ -120,7 +240,8 @@ header {
             gap: 30px;
         }
         .header-right {
-            gap: 42px;
+            gap: 20px;
+            align-items: center;
         }
         .main-menu .navigation > li {
             padding: 47px 0;
@@ -330,6 +451,7 @@ header {
                 color: #ffffff;
                 line-height: 26px;
                 font-weight: 700;
+                transition: color 0.3s ease;
             }
         }
 
@@ -348,6 +470,14 @@ header {
                     background-color: #ffffff;
                     left: 0;
                     bottom: 0;
+                    transition: background-color 0.3s ease, width 0.3s ease;
+                }
+            }
+            &:hover > a {
+                color: var(--Lime);
+
+                &::after {
+                    background-color: var(--Lime);
                 }
             }
             &.current-menu {
@@ -398,6 +528,11 @@ header {
         &:hover {
             &::after {
                 transform: rotate(-180deg);
+                color: var(--Lime);
+            }
+
+            > a {
+                color: var(--Lime);
             }
         }
     }
