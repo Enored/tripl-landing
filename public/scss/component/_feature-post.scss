@@ -47,19 +47,6 @@
         }
         &.categories {
         }
-        &.tag--discount {
-            position: absolute;
-            left: 20px;
-            bottom: 56px;
-            z-index: 5;
-            height: 34px;
-            padding: 0 17px;
-            font-size: 12px;
-            line-height: 1;
-            background-color: var(--Lime);
-            color: #000000;
-        }
-
         &.tag--price {
             position: absolute;
             left: 20px;
@@ -70,8 +57,8 @@
             font-size: 11px;
             line-height: 1;
             gap: 8px;
-            background-color: var(--Primary);
-            color: #ffffff;
+            background-color: var(--Lime);
+            color: #000000;
 
             s {
                 text-decoration: line-through;
@@ -83,6 +70,20 @@
                 font-weight: 700;
             }
         }
+
+        &.tag--days {
+            position: absolute;
+            right: 20px;
+            bottom: 20.5px;
+            z-index: 5;
+            height: 28px;
+            padding: 0 14px;
+            font-size: 11px;
+            line-height: 1;
+            font-weight: 700;
+            background-color: var(--Primary);
+            color: #ffffff;
+        }
     }
     .wrap-meta {
         flex-wrap: wrap;
@@ -91,10 +92,18 @@
 
     .title-row {
         display: flex;
-        align-items: flex-start;
+        align-items: center;
         justify-content: space-between;
         gap: 12px;
         margin-bottom: 12px;
+
+        .title-row__text {
+            flex: 1 1 auto;
+            min-width: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
 
         .title {
             flex: 1 1 auto;
@@ -107,7 +116,28 @@
             flex: 0 0 auto;
             position: relative;
             text-decoration: none;
-            margin-top: 2px;
+            margin-top: 0;
+            align-self: center;
+        }
+
+        &.title-row--with-subtitle {
+            margin-bottom: 20px;
+
+            .feature-post-subtitle {
+                margin: 0;
+                line-height: 1.35;
+            }
+        }
+    }
+
+    &.feature-post-item--tour-card {
+        .tour-card-textband {
+            padding: 14px 0 4px;
+            margin-bottom: 16px;
+
+            .title-row {
+                margin-bottom: 0;
+            }
         }
     }
     .video_btn_play {

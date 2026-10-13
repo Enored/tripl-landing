@@ -1,5 +1,5 @@
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Navigation, Pagination } from "swiper/modules";
+import { Autoplay, Navigation, Pagination } from "swiper/modules";
 import Reveal from "@/components/common/Reveal";
 import { testimonials } from "@/data/testimonials";
 
@@ -10,13 +10,13 @@ function Stars({ count }: { count: number }) {
         <svg
           key={i}
           className="testimonial-card__star"
-          width="16"
-          height="16"
+          width="22"
+          height="22"
           viewBox="0 0 24 24"
           aria-hidden="true"
         >
           <path
-            fill={i < count ? "currentColor" : "transparent"}
+            fill="currentColor"
             stroke="currentColor"
             strokeWidth="1.5"
             d="M12 2.5l2.9 5.88 6.5.95-4.7 4.58 1.11 6.47L12 17.77l-5.81 3.06 1.11-6.47-4.7-4.58 6.5-.95L12 2.5z"
@@ -32,7 +32,7 @@ export default function Testimonials() {
     <section className="section-testimonials tf-spacing-1">
       <div className="tf-container sw-layout">
         <Reveal className="heading-section d-flex justify-content-between mb_28">
-          <h3>What travellers say</h3>
+          <h3>What Travellers Say</h3>
           <div className="wrap-sw-button d-flex gap_12 md-hide">
             <div className="sw-button sz-56 v2 style-cycle nav-prev-layout snbp-testimonials">
               <i className="icon-CaretLeft" />
@@ -45,6 +45,13 @@ export default function Testimonials() {
         <Swiper
           className="swiper"
           spaceBetween={15}
+          loop
+          speed={700}
+          autoplay={{
+            delay: 2200,
+            disableOnInteraction: false,
+            pauseOnMouseEnter: true,
+          }}
           breakpoints={{
             0: { slidesPerView: 1 },
             575: { slidesPerView: 2, spaceBetween: 20 },
@@ -52,7 +59,7 @@ export default function Testimonials() {
             992: { slidesPerView: 3, spaceBetween: 32 },
             1200: { slidesPerView: 4, spaceBetween: 40 },
           }}
-          modules={[Navigation, Pagination]}
+          modules={[Autoplay, Navigation, Pagination]}
           pagination={{
             clickable: true,
             el: ".spd-testimonials",
@@ -68,7 +75,7 @@ export default function Testimonials() {
                 <div className="testimonial-card__avatar">
                   <img
                     src={item.avatar}
-                    alt=""
+                    alt={item.name || item.title}
                     width={120}
                     height={120}
                     loading="lazy"
@@ -78,6 +85,9 @@ export default function Testimonials() {
                 <h5 className="testimonial-card__title">{item.title}</h5>
                 <Stars count={item.rating} />
                 <p className="testimonial-card__excerpt text-body-1">{item.excerpt}</p>
+                {item.name ? (
+                  <p className="testimonial-card__name">{item.name}</p>
+                ) : null}
                 <a
                   href={item.href || "#"}
                   className="testimonial-card__link"

@@ -7,6 +7,7 @@ import Footer1 from "@/components/footers/Footer1";
 import Header1 from "@/components/headers/Header1";
 
 import { allBlogs } from "@/data/blogs";
+import { media } from "@/data/media";
 import SocialShare2 from "@/components/blog-single/SocialShare2";
 import Sidebar from "@/components/blog-single/Sidebar";
 
@@ -71,7 +72,7 @@ export default function SinglePostPage2() {
                       <a href="#" className="link">
                         {"author" in blog && blog.author
                           ? blog.author
-                          : "TRIPL TEAM"}
+                          : "Ravindu Dilshan"}
                       </a>
                     </li>
                   </ul>
@@ -91,7 +92,7 @@ export default function SinglePostPage2() {
                     <a href="#" className="link">
                       {"author" in blog && blog.author
                         ? blog.author
-                        : "TRIPL TEAM"}
+                        : "Ravindu Dilshan"}
                     </a>
                   </p>
                 </div>
@@ -103,7 +104,7 @@ export default function SinglePostPage2() {
                   src={
                     "imgSrc" in blog && blog.imgSrc
                       ? blog.imgSrc
-                      : "/images/feature-post/thumbs-main-post-1.webp"
+                      : media.galle.fort
                   }
                   style={{ maxHeight: "100vh", objectFit: "contain" }}
                   width={1350}
@@ -225,7 +226,7 @@ export default function SinglePostPage2() {
                             width={885}
                             height={498}
                             alt="thumbs-post"
-                            src="/images/feature-post/thumbs-post-2.webp"
+                            src={media.kandy.city}
                           />
                         </div>
                         <div className="passage">

@@ -1,7 +1,7 @@
 import { featurePosts2 } from "@/data/blogs";
 
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Navigation, Pagination } from "swiper/modules";
+import { Autoplay, Navigation, Pagination } from "swiper/modules";
 import BlogCard1 from "@/components/blog-cards/BlogCard1";
 import Reveal from "@/components/common/Reveal";
 
@@ -10,7 +10,7 @@ export default function PopularBlogs() {
     <div className="section-most-popular tf-spacing-1">
       <div className="tf-container sw-layout">
         <Reveal className="heading-section d-flex justify-content-between mb_28">
-          <h3>Journeys travellers are booking</h3>
+          <h3>Journeys Travellers Are Booking</h3>
           <div className="wrap-sw-button d-flex gap_12 md-hide">
             <div className="sw-button sz-56 v2 style-cycle nav-prev-layout snbp6">
               <i className="icon-CaretLeft" />
@@ -23,6 +23,13 @@ export default function PopularBlogs() {
         <Swiper
           className="swiper"
           spaceBetween={15}
+          loop
+          speed={700}
+          autoplay={{
+            delay: 2200,
+            disableOnInteraction: false,
+            pauseOnMouseEnter: true,
+          }}
           breakpoints={{
             0: { slidesPerView: 1 },
             575: {
@@ -41,7 +48,7 @@ export default function PopularBlogs() {
               spaceBetween: 40,
             },
           }}
-          modules={[Navigation, Pagination]}
+          modules={[Autoplay, Navigation, Pagination]}
           pagination={{
             clickable: true,
             el: ".spd6",
@@ -53,7 +60,12 @@ export default function PopularBlogs() {
         >
           {featurePosts2.map((post, index) => (
             <SwiperSlide className="swiper-slide" key={index}>
-              <BlogCard1 post={post} showDiscount />
+              <BlogCard1
+                post={post}
+                showDiscount
+                showReadTime={false}
+                showDate={false}
+              />
             </SwiperSlide>
           ))}
           <div className="sw-dots sw-pagination-layout mt_22 justify-content-center d-flex d-md-none spd6" />

@@ -24,6 +24,9 @@ export default function SocialPills() {
               <SwiperSlide key={`${item.icon}-${item.label}-${index}`}>
                 <a
                   href={item.href}
+                  {...(item.href.startsWith("http")
+                    ? { target: "_blank", rel: "noopener noreferrer" }
+                    : {})}
                   className="social-pill social-item d-flex align-items-center justify-content-center text-body-1 fw-7 gap_8"
                 >
                   <i className={item.icon} aria-hidden="true" />

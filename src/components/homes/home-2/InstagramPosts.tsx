@@ -9,7 +9,9 @@ export default function InstagramPosts() {
             <span className="icon-InstagramLogo icon" />
             <h4 className="title">Follow The Journey</h4>
             <a
-              href="#"
+              href="https://www.instagram.com/triplvoyage/"
+              target="_blank"
+              rel="noopener noreferrer"
               className="hover-underline-link fw-7 text_on-surface-color text-body-1"
             >
               Follow Us
@@ -20,7 +22,12 @@ export default function InstagramPosts() {
               className={`hover-image-translate ${img.extraClass || ""}`}
               key={index}
             >
-              <a href="#" className="img-style rounded-16 w-100">
+              <a
+                href="https://www.instagram.com/triplvoyage/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="img-style rounded-16 w-100"
+              >
                 <img
                   className="lazyload w-100"
                   decoding="async"

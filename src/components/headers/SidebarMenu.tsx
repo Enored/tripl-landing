@@ -55,13 +55,24 @@ export default function SidebarMenu() {
                 </a>
               </li>
               <li className="h6 fw-7 text_on-surface-color">
-                <a href="#" className="d-flex align-items-center gap_12">
+                <a
+                  href="https://www.instagram.com/triplvoyage/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="d-flex align-items-center gap_12"
+                >
                   <i className="icon-InstagramLogo"></i>180 vetted partners
                 </a>
               </li>
             </ul>
           </div>
           <ul id="menu-mobile-menu" className="style-1">
+            <li className="menu-item">
+              <Link to={`/`} className="item-menu-mobile">
+                Journeys
+              </Link>
+            </li>
+            {/*
             <li className="menu-item menu-item-has-children-mobile">
               <a
                 href="#dropdown-menu-one"
@@ -90,6 +101,7 @@ export default function SidebarMenu() {
                 </ul>
               </div>
             </li>
+            */}
             <li className="menu-item">
               <a href="#about" className="item-menu-mobile nav_link">
                 About

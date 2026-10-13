@@ -1,5 +1,5 @@
-import { Link } from "react-router-dom";
 import SiteLogo from "@/components/common/SiteLogo";
+import { whatsappChatUrl } from "@/data/socialPills";
 
 const brandStats = [
   {
@@ -36,21 +36,26 @@ export default function BrandSplit() {
                 "url(/images/tripl/brand-split-adventure.webp)",
             }}
           >
-            <SiteLogo className="brand-split__logo" />
-            <img
-              className="brand-split__marvel"
-              src="/images/tripl/marvel-logo.webp"
-              alt="The Marvel Sri Lanka Adventures & Expeditions"
-              width={160}
-              height={64}
-            />
+            <div className="brand-split__brands">
+              <SiteLogo className="brand-split__logo" />
+              <span className="brand-split__x" aria-hidden="true">
+                ×
+              </span>
+              <img
+                className="brand-split__marvel"
+                src="/images/tripl/marvel-logo.webp"
+                alt="The Marvel Sri Lanka Adventures & Expeditions"
+                width={160}
+                height={64}
+              />
+            </div>
           </div>
           <div className="brand-split__panel brand-split__panel--lime">
             <div className="brand-split__content">
               <div className="brand-split__copy">
                 <p className="brand-split__eyebrow">What our clients say</p>
                 <h2 className="brand-split__title">
-                  <span className="brand-split__title-accent">Awesome</span>{" "}
+                  <span className="title-gradient-accent">Awesome</span>{" "}
                   Reviews
                 </h2>
                 <p className="brand-split__text">
@@ -71,8 +76,10 @@ export default function BrandSplit() {
               </ul>
 
               <div className="brand-split__cta">
-                <Link
-                  to="/contact"
+                <a
+                  href={whatsappChatUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="tf-btn style-2 btn-switch-text animate-hover-btn brand-split__btn"
                 >
                   <span>
@@ -80,7 +87,7 @@ export default function BrandSplit() {
                       Join us Now!
                     </span>
                   </span>
-                </Link>
+                </a>
               </div>
             </div>
           </div>

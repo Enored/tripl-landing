@@ -1,10 +1,10 @@
 export const homePages = [
   { href: "/", label: "Overview", isCurrent: true },
-  { href: "/homepage-2", label: "Explore", isCurrent: false },
-  { href: "/homepage-3", label: "Plan", isCurrent: false },
+  // { href: "/homepage-2", label: "Explore", isCurrent: false },
+  // { href: "/homepage-3", label: "Plan", isCurrent: false },
 ];
 export const categoryLinks = [
-  { href: "/categories-1", label: "Browse By Grid" },
+  { href: "/experiences", label: "Browse By Grid" },
   { href: "/categories-2", label: "Browse By List" },
 ];
 export const singlePostLinks = [

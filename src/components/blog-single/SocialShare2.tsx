@@ -4,7 +4,9 @@ export default function SocialShare2() {
       {" "}
       <li>
         <a
-          href="#"
+          href="https://www.facebook.com/triplvoyage/"
+          target="_blank"
+          rel="noopener noreferrer"
           className="social-item d-flex align-items-center text-body-1 fw-7 gap_11 text_on-surface-color"
         >
           <i className="icon-FacebookLogo" />
@@ -22,7 +24,9 @@ export default function SocialShare2() {
       </li>
       <li>
         <a
-          href="#"
+          href="https://www.instagram.com/triplvoyage/"
+          target="_blank"
+          rel="noopener noreferrer"
           className="social-item d-flex align-items-center text-body-1 fw-7 gap_11 text_on-surface-color"
         >
           <i className="icon-InstagramLogo" />

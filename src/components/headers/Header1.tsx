@@ -1,9 +1,8 @@
-import { Link } from "react-router-dom";
-
 import { useEffect, useState } from "react";
 import Nav from "./Nav";
 import DarkModeToggler from "./DarkModeToggler";
 import SiteLogo from "@/components/common/SiteLogo";
+import { whatsappChatUrl } from "@/data/socialPills";
 
 export default function Header1() {
   const [isFixed, setIsFixed] = useState(false);
@@ -36,7 +35,12 @@ export default function Header1() {
           <div className="topbar-inner d-flex justify-content-between align-items-center">
             <ul className="tf-social d-flex lg-hide">
               <li>
-                <a href="#" className="icon-FacebookLogo" />
+                <a
+                  href="https://www.facebook.com/triplvoyage/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="icon-FacebookLogo"
+                />
               </li>
               <li>
                 <a href="#" className="icon-XLogo" />
@@ -45,14 +49,21 @@ export default function Header1() {
                 <a href="#" className="icon-PinterestLogo" />
               </li>
               <li>
-                <a href="#" className="icon-InstagramLogo" />
+                <a
+                  href="https://www.instagram.com/triplvoyage/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="icon-InstagramLogo"
+                />
               </li>
             </ul>
             <SiteLogo />
             <div className="wrap d-flex justify-content-end">
               <DarkModeToggler />
-              <Link
-                to={`/contact`}
+              <a
+                href={whatsappChatUrl}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="tf-btn style-2 btn-switch-text animate-hover-btn md-hide"
               >
                 <span>
@@ -60,7 +71,7 @@ export default function Header1() {
                     Let's talk!
                   </span>
                 </span>
-              </Link>
+              </a>
             </div>
           </div>
         </div>

@@ -12,37 +12,37 @@ export const categories = [
 
 export const categoryItems = [
   {
-    img: "/images/tripl/yala-leopard-square.jpg",
+    img: "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/32/39/cd/79/caption.jpg?w=500&h=-1&s=1",
     title: "Wildlife & Safari",
     posts: 231,
   },
   {
-    img: "/images/tripl/tea-plantation-nuwara-eliya.jpg",
+    img: "https://i.guim.co.uk/img/media/eb2280a1e1df8f60ac7739724a75ccd2d03426be/0_161_4928_2957/master/4928.jpg?width=1200&quality=85&auto=format&fit=max&s=969c1e1c1661ee9a0cf08789fecf78f7",
     title: "Hill Country",
     posts: 182,
   },
   {
-    img: "/images/tripl/mirissa-beach.jpg",
+    img: "https://ouratravel.com/wp-content/uploads/2026/06/mirissa-beach-sri-lanka1-scaled.webp",
     title: "Southern Coast",
     posts: 124,
   },
   {
-    img: "/images/tripl/kandy-temple-of-tooth.jpg",
+    img: "https://rootsabroadtravel.com/wp-content/uploads/2024/01/The-Best-Things-to-Do-in-Kandy-Sri-Lanka.jpg",
     title: "Culture & Heritage",
     posts: 192,
   },
   {
-    img: "/images/tripl/arugam-bay-surf.jpg",
+    img: "https://naturesurfvillas.lk/wp-content/uploads/2025/08/pexels-photo-5232116-scaled.jpeg",
     title: "Surf & Adventure",
     posts: 241,
   },
   {
-    img: "/images/tripl/sri-lanka-food-rice-curry.jpg",
+    img: "https://upload.wikimedia.org/wikipedia/commons/6/62/Colombo_city_skyline_at_night.png",
     title: "Food & Flavours",
     posts: 162,
   },
   {
-    img: "/images/tripl/sigiriya-square.jpg",
+    img: "https://media.audleytravel.com/-/media/images/home/indian-subcontinent/sri-lanka/places/gi_1175514640_sigiriya_sunset_3000x1000.jpg?q=60&w=1920&h=685",
     title: "Culture & Heritage",
     posts: 231,
   },
@@ -52,27 +52,27 @@ export const mediaItems = [
   {
     title: "Wildlife & Safari",
     posts: 231,
-    imgSrc: "/images/tripl/yala-jeep-safari.jpg",
+    imgSrc: "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=60%2Cwidth=400%2Cheight=265%2Cdpr=2/tour_img/84827278aa1d49f5e3b762032535506c132ce32747ec1c42aa8c98b4f748666a.png",
   },
   {
     title: "Hill Country",
     posts: 182,
-    imgSrc: "/images/tripl/hill-country-train.jpg",
+    imgSrc: "https://i.guim.co.uk/img/media/eb2280a1e1df8f60ac7739724a75ccd2d03426be/0_161_4928_2957/master/4928.jpg?width=1200&quality=85&auto=format&fit=max&s=969c1e1c1661ee9a0cf08789fecf78f7",
   },
   {
     title: "Southern Coast",
     posts: 124,
-    imgSrc: "/images/tripl/trincomalee-beach.jpg",
+    imgSrc: "https://jetwingtravels.com/wp-content/uploads/2023/08/Negombo-1920-x-1080.jpg",
   },
   {
     title: "Culture & Heritage",
     posts: 241,
-    imgSrc: "/images/tripl/galle-fort-square.jpg",
+    imgSrc: "https://srilankatourisminfo.com/wp-content/uploads/2026/01/Galle-Fort-Walking-Tour.png",
   },
   {
     title: "Food & Flavours",
     posts: 192,
-    imgSrc: "/images/tripl/sri-lanka-hoppers.jpg",
+    imgSrc: "https://imagedelivery.net/W3Iz4WACAy2J0qT0cCT3xA/didi/articles/pg7gd1tdoiapvfw3zwk01dbc/public",
   },
 ];
 

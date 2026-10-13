@@ -23,7 +23,7 @@ export default function Sidebar() {
             </div>
             <h4 className="mb_4">
               <a href="#" className="link">
-                Nadia Fernando
+                Ravindu Dilshan
               </a>
             </h4>
             <p className="text-body-1">Trip Designer, Colombo</p>
@@ -42,7 +42,12 @@ export default function Sidebar() {
               </a>
             </li>
             <li className="text-title fw-7 text_on-surface-color">
-              <a href="#" className="d-flex align-items-center gap_12">
+              <a
+                href="https://www.instagram.com/triplvoyage/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="d-flex align-items-center gap_12"
+              >
                 <i className="icon-InstagramLogo" />
                 180 vetted partners
               </a>

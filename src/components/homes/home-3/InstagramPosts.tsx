@@ -1,4 +1,5 @@
 import { instagramItems } from "@/data/instagramPosts";
+import { media } from "@/data/media";
 
 import NewsLetterForm from "@/components/common/NewsLetterForm";
 
@@ -12,7 +13,9 @@ export default function InstagramPosts() {
               <span className="icon-InstagramLogo icon" />
               <h3 className="title">Follow The Journey</h3>
               <a
-                href="#"
+                href="https://www.instagram.com/triplvoyage/"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="hover-underline-link fw-7 text_on-surface-color text-body-1"
               >
                 Follow Us
@@ -20,7 +23,12 @@ export default function InstagramPosts() {
             </div>
             {instagramItems.slice(0, 3).map((item, index) => (
               <div className="hover-image-translate" key={index}>
-                <a href="#" className="img-style rounded-12 w-100">
+                <a
+                  href="https://www.instagram.com/triplvoyage/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="img-style rounded-12 w-100"
+                >
                   <img
                     className="lazyload w-100"
                     loading="lazy"
@@ -37,7 +45,12 @@ export default function InstagramPosts() {
             <div className="tf-grid-layout sm-col-2 mb_30">
               {instagramItems.slice(3).map((item, index) => (
                 <div className="hover-image-translate" key={index}>
-                  <a href="#" className="img-style rounded-12 w-100">
+                  <a
+                    href="https://www.instagram.com/triplvoyage/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="img-style rounded-12 w-100"
+                  >
                     <img
                       className="lazyload w-100"
                       loading="lazy"
@@ -50,14 +63,19 @@ export default function InstagramPosts() {
                 </div>
               ))}
               <div className="hover-image-translate">
-                <a href="#" className="img-style rounded-12 w-100">
+                <a
+                  href="https://www.instagram.com/triplvoyage/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="img-style rounded-12 w-100"
+                >
                   <img
                     className="lazyload w-100"
                     loading="lazy"
                     width={330}
                     height={330}
                     alt="instagram"
-                    src="/images/sections/ins-3.webp"
+                    src={media.galle.fort}
                   />
                 </a>
               </div>

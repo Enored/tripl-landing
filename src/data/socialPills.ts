@@ -4,6 +4,14 @@ export type SocialPill = {
   href: string;
 };
 
+/** Tripl Voyage WhatsApp chat link for CTA buttons. */
+export const whatsappChatUrl = "https://wa.me/message/MUG4DTMLBEQUI1";
+
+const SOCIAL_HREFS: Record<string, string> = {
+  Facebook: "https://www.facebook.com/triplvoyage/",
+  Instagram: "https://www.instagram.com/triplvoyage/",
+};
+
 const socialPillBases: Omit<SocialPill, "href">[] = [
   { label: "Facebook", icon: "icon-FacebookLogo" },
   { label: "Twitter", icon: "icon-XLogo" },
@@ -22,7 +30,7 @@ export const socialPills: SocialPill[] = Array.from(
     const base = socialPillBases[index % socialPillBases.length];
     return {
       ...base,
-      href: "#",
+      href: SOCIAL_HREFS[base.label] ?? "#",
     };
   }
 );

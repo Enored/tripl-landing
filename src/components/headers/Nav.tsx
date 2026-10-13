@@ -1,20 +1,20 @@
 "use client";
 
-import { useEffect, useState } from "react";
-import {
-  categoryLinks,
-  categoryLinks2,
-  homePages,
-  singlePostLinks,
-} from "@/data/menu";
+import { useEffect /*, useState */ } from "react";
+// import {
+//   categoryLinks,
+//   categoryLinks2,
+//   homePages,
+//   singlePostLinks,
+// } from "@/data/menu";
 
-import { type MenuItem } from "@/types/menu-item";
+// import { type MenuItem } from "@/types/menu-item";
 import { Link, useLocation } from "react-router-dom";
 import Splitting from "splitting";
 
 export default function Nav() {
   const { pathname } = useLocation();
-  const [overlayEnabled, setOverlayEnabled] = useState(false);
+  // const [overlayEnabled, setOverlayEnabled] = useState(false);
   useEffect(() => {
     Splitting();
   }, []);
@@ -23,16 +23,31 @@ export default function Nav() {
   const isMenuActive = (link: { href: string }) =>
     link.href?.split("/")[1] == pathname.split("/")[1];
 
-  const isMenuParentActive = (menu: MenuItem[]) =>
-    menu.some((elm) => isMenuActive(elm));
+  // const isMenuParentActive = (menu: MenuItem[]) =>
+  //   menu.some((elm) => isMenuActive(elm));
 
   // shared handlers
-  const handleEnter = () => setOverlayEnabled(true);
-  const handleLeave = () => setOverlayEnabled(false);
+  // const handleEnter = () => setOverlayEnabled(true);
+  // const handleLeave = () => setOverlayEnabled(false);
 
   return (
     <>
-      {/* Journeys */}
+      {/* Journeys — direct link to homepage (Overview); dropdown kept commented */}
+      <li
+        className={`text-menu ${
+          isMenuActive({ href: "/" }) ? " current-menu" : ""
+        }`}
+      >
+        <Link to={`/`} className="toggle splitting">
+          <span className="text" data-splitting="">
+            Journeys
+          </span>
+          <span className="text" data-splitting="">
+            Journeys
+          </span>
+        </Link>
+      </li>
+      {/*
       <li
         className={`has-child text-menu ${
           isMenuParentActive(homePages) ? "current-menu" : ""
@@ -61,8 +76,24 @@ export default function Nav() {
           ))}
         </ul>
       </li>
+      */}
 
-      {/* Experiences */}
+      {/* Experiences — default: Browse By Grid; dropdown kept commented */}
+      <li
+        className={`text-menu ${
+          isMenuActive({ href: "/experiences" }) ? " current-menu" : ""
+        }`}
+      >
+        <Link to={`/experiences`} className="toggle splitting">
+          <span className="text" data-splitting="">
+            Experiences
+          </span>
+          <span className="text" data-splitting="">
+            Experiences
+          </span>
+        </Link>
+      </li>
+      {/*
       <li
         className={`has-child text-menu ${
           isMenuParentActive(categoryLinks) ? "current-menu" : ""
@@ -91,8 +122,24 @@ export default function Nav() {
           ))}
         </ul>
       </li>
+      */}
 
-      {/* Journal */}
+      {/* Journal — default: Journal — Feature; dropdown kept commented */}
+      <li
+        className={`text-menu ${
+          isMenuActive({ href: "/single-post-1/22" }) ? " current-menu" : ""
+        }`}
+      >
+        <Link to={`/single-post-1/22`} className="toggle splitting">
+          <span className="text" data-splitting="">
+            Journal
+          </span>
+          <span className="text" data-splitting="">
+            Journal
+          </span>
+        </Link>
+      </li>
+      {/*
       <li
         className={`has-child text-menu ${
           isMenuParentActive(singlePostLinks) ? "current-menu" : ""
@@ -121,8 +168,29 @@ export default function Nav() {
           ))}
         </ul>
       </li>
+      */}
 
-      {/* Destinations */}
+      {/* Destinations — default: Wildlife & Safari; dropdown kept commented */}
+      <li
+        className={`text-menu ${
+          isMenuActive({ href: "/categories-1/wildlife-safari" })
+            ? " current-menu"
+            : ""
+        }`}
+      >
+        <Link
+          to={`/categories-1/wildlife-safari`}
+          className="toggle splitting"
+        >
+          <span className="text" data-splitting="">
+            Destinations
+          </span>
+          <span className="text" data-splitting="">
+            Destinations
+          </span>
+        </Link>
+      </li>
+      {/*
       <li
         className="has-child text-menu"
         onMouseEnter={handleEnter}
@@ -144,6 +212,7 @@ export default function Nav() {
           ))}
         </ul>
       </li>
+      */}
 
       {/* About */}
       <li
@@ -177,11 +246,11 @@ export default function Nav() {
         </Link>
       </li>
 
-      <div
+      {/* <div
         className={`overlay-nav ${
           overlayEnabled ? "menu-overlay-enabled" : ""
         } `}
-      ></div>
+      ></div> */}
     </>
   );
 }

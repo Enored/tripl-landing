@@ -1,24 +1,25 @@
-import {
-  categoryLinks,
-  categoryLinks2,
-  homePages,
-  singlePostLinks,
-} from "@/data/menu";
-import type { MenuItem } from "@/types/menu-item";
+// import {
+//   categoryLinks,
+//   categoryLinks2,
+//   homePages,
+//   singlePostLinks,
+// } from "@/data/menu";
+// import type { MenuItem } from "@/types/menu-item";
 import { useEffect, useRef } from "react";
 
 import { Link, useLocation } from "react-router-dom";
 import * as bootstrap from "bootstrap"; // ✅ Import at the top
 import SiteLogo from "@/components/common/SiteLogo";
+import { whatsappChatUrl } from "@/data/socialPills";
 
 export default function MobileMenu() {
   const { pathname } = useLocation();
   const isMenuActive = (link: { href: string }) => {
     return link.href?.split("/")[1] == pathname.split("/")[1];
   };
-  const isMenuParentActive = (menu: MenuItem[]) => {
-    return menu.some((item) => isMenuActive(item));
-  };
+  // const isMenuParentActive = (menu: MenuItem[]) => {
+  //   return menu.some((item) => isMenuActive(item));
+  // };
 
   const mobileMeneRef = useRef<HTMLDivElement>(null);
 
@@ -52,6 +53,16 @@ export default function MobileMenu() {
         <div className="mb-body">
           <ul id="menu-mobile-menu" className="style-1">
             <li
+              className={`menu-item ${
+                isMenuActive({ href: "/" }) ? "active" : ""
+              }`}
+            >
+              <Link to={`/`} className="item-menu-mobile">
+                Journeys
+              </Link>
+            </li>
+            {/*
+            <li
               className={`menu-item menu-item-has-children-mobile  ${
                 isMenuParentActive(homePages) ? "active" : ""
               } `}
@@ -84,6 +95,17 @@ export default function MobileMenu() {
                 </ul>
               </div>
             </li>
+            */}
+            <li
+              className={`menu-item ${
+                isMenuActive({ href: "/experiences" }) ? "active" : ""
+              }`}
+            >
+              <Link to={`/experiences`} className="item-menu-mobile">
+                Experiences
+              </Link>
+            </li>
+            {/*
             <li
               className={`menu-item menu-item-has-children-mobile  ${
                 isMenuParentActive(categoryLinks) ? "active" : ""
@@ -117,6 +139,17 @@ export default function MobileMenu() {
                 </ul>
               </div>
             </li>
+            */}
+            <li
+              className={`menu-item ${
+                isMenuActive({ href: "/single-post-1/22" }) ? "active" : ""
+              }`}
+            >
+              <Link to={`/single-post-1/22`} className="item-menu-mobile">
+                Journal
+              </Link>
+            </li>
+            {/*
             <li
               className={`menu-item menu-item-has-children-mobile  ${
                 isMenuParentActive(singlePostLinks) ? "active" : ""
@@ -150,6 +183,22 @@ export default function MobileMenu() {
                 </ul>
               </div>
             </li>
+            */}
+            <li
+              className={`menu-item ${
+                isMenuActive({ href: "/categories-1/wildlife-safari" })
+                  ? "active"
+                  : ""
+              }`}
+            >
+              <Link
+                to={`/categories-1/wildlife-safari`}
+                className="item-menu-mobile"
+              >
+                Destinations
+              </Link>
+            </li>
+            {/*
             <li className="menu-item menu-item-has-children-mobile">
               <a
                 href="#dropdown-menu-four"
@@ -174,6 +223,7 @@ export default function MobileMenu() {
                 </ul>
               </div>
             </li>
+            */}
             <li
               className={`menu-item    ${
                 isMenuActive({ href: "/about" }) ? "active" : ""
@@ -194,9 +244,14 @@ export default function MobileMenu() {
             </li>
           </ul>
           <div className="support">
-            <Link to={`/contact`} className="tf-btn style-2 animate-hover-btn">
+            <a
+              href={whatsappChatUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="tf-btn style-2 animate-hover-btn"
+            >
               <span>Let's Talk!</span>
-            </Link>
+            </a>
             <a href="#" className="text-need">
               {" "}
               Need help?
@@ -222,13 +277,23 @@ export default function MobileMenu() {
                       <a href="#" className="icon-XLogo" />
                     </li>
                     <li>
-                      <a href="#" className="icon-FacebookLogo" />
+                      <a
+                        href="https://www.facebook.com/triplvoyage/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="icon-FacebookLogo"
+                      />
                     </li>
                     <li>
                       <a href="#" className="icon-PinterestLogo" />
                     </li>
                     <li>
-                      <a href="#" className="icon-InstagramLogo" />
+                      <a
+                        href="https://www.instagram.com/triplvoyage/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="icon-InstagramLogo"
+                      />
                     </li>
                   </ul>
                 </div>

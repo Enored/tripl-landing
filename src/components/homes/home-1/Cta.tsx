@@ -1,5 +1,5 @@
-import { Link } from "react-router-dom";
 import Reveal from "@/components/common/Reveal";
+import { whatsappChatUrl } from "@/data/socialPills";
 
 export default function Cta() {
   return (
@@ -12,8 +12,10 @@ export default function Cta() {
             <br />
             a trip designer who lives on the island.
           </p>
-          <Link
-            to={`/contact`}
+          <a
+            href={whatsappChatUrl}
+            target="_blank"
+            rel="noopener noreferrer"
             className="tf-btn btn-switch-text animate-hover-btn mx-auto"
           >
             <span>
@@ -21,7 +23,7 @@ export default function Cta() {
                 Build My Journey
               </span>
             </span>
-          </Link>
+          </a>
         </Reveal>
       </div>
     </div>

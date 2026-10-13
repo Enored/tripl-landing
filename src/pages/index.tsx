@@ -9,6 +9,7 @@ import HighlightPosts from "@/components/homes/home-1/HighlightPosts";
 import PopularBlogs from "@/components/homes/home-1/PopularBlogs";
 import ExperienceTypes from "@/components/homes/home-1/ExperienceTypes";
 import BrandSplit from "@/components/homes/home-1/BrandSplit";
+import FeatureImageCards from "@/components/homes/home-1/FeatureImageCards";
 import SocialPills from "@/components/homes/home-1/SocialPills";
 import Testimonials from "@/components/homes/home-1/Testimonials";
 const metadata = {
@@ -24,6 +25,7 @@ export default function Homepage1() {
       <Hero />
       <ExperienceTypes />
       <BrandSplit />
+      <FeatureImageCards />
       <SocialPills />
       <div className="main-content">
         <PopularBlogs />

@@ -162,7 +162,7 @@ export default function Hero() {
                 </div>
                 <h4 className="mb_4">
                   <a href="#" className="link">
-                    Nadia Fernando
+                    Ravindu Dilshan
                   </a>
                 </h4>
                 <p className="text-body-1">Trip Designer, Colombo</p>

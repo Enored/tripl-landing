@@ -28,9 +28,15 @@ const contactItems = [
     title: "Our Social Media:",
     socialIcons: [
       { href: "#", className: "icon-XLogo" },
-      { href: "#", className: "icon-FacebookLogo" },
+      {
+        href: "https://www.facebook.com/triplvoyage/",
+        className: "icon-FacebookLogo",
+      },
       { href: "#", className: "icon-PinterestLogo" },
-      { href: "#", className: "icon-InstagramLogo" },
+      {
+        href: "https://www.instagram.com/triplvoyage/",
+        className: "icon-InstagramLogo",
+      },
     ],
   },
 ];
@@ -101,6 +107,12 @@ export default function ContactPage() {
                               <li key={i}>
                                 <a
                                   href={icon.href}
+                                  {...(icon.href.startsWith("http")
+                                    ? {
+                                        target: "_blank",
+                                        rel: "noopener noreferrer",
+                                      }
+                                    : {})}
                                   className={icon.className}
                                 />
                               </li>

@@ -1,6 +1,5 @@
-import { Link } from "react-router-dom";
-
 import DarkModeToggler from "./DarkModeToggler";
+import { whatsappChatUrl } from "@/data/socialPills";
 
 export default function Header3() {
   return (
@@ -28,8 +27,10 @@ export default function Header3() {
           </form>
           <div className="wrap d-flex justify-content-end">
             <DarkModeToggler />
-            <Link
-              to={`/contact`}
+            <a
+              href={whatsappChatUrl}
+              target="_blank"
+              rel="noopener noreferrer"
               className="tf-btn style-2 animate-hover-btn btn-switch-text md-hide"
             >
               <span>
@@ -37,7 +38,7 @@ export default function Header3() {
                   Let's talk!
                 </span>
               </span>
-            </Link>
+            </a>
           </div>
         </div>
       </div>

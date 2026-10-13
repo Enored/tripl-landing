@@ -13,7 +13,7 @@ export default function EditorsPic() {
     <div className="section-editor-pick">
       <div className="tf-container">
         <div className="heading-section mb_27">
-          <h3>Featured journey</h3>
+          <h3>Featured Journey</h3>
         </div>
         <div className="row wrap">
           <div className="col-lg-6">
@@ -22,12 +22,15 @@ export default function EditorsPic() {
                 className="feature-post-item style-default hover-image-translate item-grid"
                 key={index}
               >
-                <div className="img-style mb_28">
+                <div
+                  className="img-style mb_28"
+                  style={{ aspectRatio: "885 / 664" }}
+                >
                   <img
                     className="lazyload"
                     decoding="async"
                     loading="lazy"
-                    srcSet={`${post.imgSrc} 400w`}
+                    srcSet={`${post.imgSrc} 885w`}
                     sizes="(max-width: 885px) 100vw, 885px"
                     width={885}
                     height={664}
@@ -99,7 +102,7 @@ export default function EditorsPic() {
                 className="feature-post-item style-list v2 hover-image-translate"
                 key={index}
               >
-                <div className="img-style">
+                <div className="img-style" style={{ aspectRatio: "4 / 3" }}>
                   <img
                     className={`lazyload ${openVideo == index ? "hide" : ""} `}
                     decoding="async"

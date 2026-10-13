@@ -16,17 +16,17 @@ export default function HighlightPosts() {
         </Reveal>
         <div className="tf-grid-layout lg-col-3">
           <div className="col-feature item-grid">
-            {simpleFeaturePosts.map((post, index) => (
+            {simpleFeaturePosts.slice(0, 1).map((post, index) => (
               <BlogCard1 key={index} post={post} />
             ))}
           </div>
           <div className="col-feature item-grid">
-            {minimalFeaturePosts.map((post, index) => (
+            {minimalFeaturePosts.slice(0, 1).map((post, index) => (
               <BlogCard1 key={index} post={post} />
             ))}
           </div>
           <div className="col-feature item-grid">
-            {productivityPosts.map((post, index) => (
+            {productivityPosts.slice(0, 1).map((post, index) => (
               <BlogCard1 key={index} post={post} />
             ))}
           </div>

@@ -1,9 +1,8 @@
-import { Link } from "react-router-dom";
-
 import { useEffect, useState } from "react";
 import Nav from "./Nav";
 import DarkModeToggler from "./DarkModeToggler";
 import SiteLogo from "@/components/common/SiteLogo";
+import { whatsappChatUrl } from "@/data/socialPills";
 
 export default function Header2() {
   const [isFixed, setIsFixed] = useState(false);
@@ -55,8 +54,10 @@ export default function Header2() {
               >
                 <i className="icon-search" />
               </a>
-              <Link
-                to={`/contact`}
+              <a
+                href={whatsappChatUrl}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="tf-btn style-2 animate-hover-btn btn-switch-text md-hide"
               >
                 <span>
@@ -64,7 +65,7 @@ export default function Header2() {
                     Let's talk!
                   </span>
                 </span>
-              </Link>
+              </a>
               <div
                 className="mobile-button d-xl-none"
                 data-bs-toggle="offcanvas"

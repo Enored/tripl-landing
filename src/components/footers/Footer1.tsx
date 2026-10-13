@@ -59,7 +59,12 @@ export default function Footer1({
             </p>
             <ul className="tf-social d-flex">
               <li>
-                <a href="#" className="icon-FacebookLogo" />
+                <a
+                  href="https://www.facebook.com/triplvoyage/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="icon-FacebookLogo"
+                />
               </li>
               <li>
                 <a href="#" className="icon-XLogo" />
@@ -68,7 +73,12 @@ export default function Footer1({
                 <a href="#" className="icon-PinterestLogo" />
               </li>
               <li>
-                <a href="#" className="icon-InstagramLogo" />
+                <a
+                  href="https://www.instagram.com/triplvoyage/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="icon-InstagramLogo"
+                />
               </li>
             </ul>
           </div>
