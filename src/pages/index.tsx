@@ -6,7 +6,7 @@ import EditorsPic from "@/components/homes/home-1/EditorsPic";
 import Hero from "@/components/homes/home-1/Hero";
 import HighlightPosts from "@/components/homes/home-1/HighlightPosts";
 // import LatestPosts from "@/components/homes/home-1/LatestPosts";
-import PopularBlogs from "@/components/homes/home-1/PopularBlogs";
+import TripsSection from "@/components/trips/TripsSection";
 import ExperienceTypes from "@/components/homes/home-1/ExperienceTypes";
 import BrandSplit from "@/components/homes/home-1/BrandSplit";
 import FeatureImageCards from "@/components/homes/home-1/FeatureImageCards";
@@ -28,7 +28,7 @@ export default function Homepage1() {
       <FeatureImageCards />
       <SocialPills />
       <div className="main-content">
-        <PopularBlogs />
+        <TripsSection />
         <EditorsPic />
         <Testimonials />
         {/* <LatestPosts /> Stories from the Island */}

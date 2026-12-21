@@ -1,4 +1,5 @@
 import "../public/scss/main.scss";
+import "./styles/tripl-clean.css";
 import { lazy, Suspense } from "react";
 import { ErrorBoundary } from "react-error-boundary";
 // Providers & Common
@@ -24,6 +25,7 @@ const SingleCategoryPage = lazy(
 );
 
 const SinglePostPage1 = lazy(() => import("./pages/blog-single/single-post-1"));
+const TourPage = lazy(() => import("./pages/tours"));
 const SinglePostPage2 = lazy(() => import("./pages/blog-single/single-post-2"));
 
 const AboutPage = lazy(() => import("./pages/about"));
@@ -81,7 +83,7 @@ export default function App() {
                 />
                 <Route path="categories-2" element={<CategoryPage2 />} />
 
-                <Route path="tours/:slug" element={<SinglePostPage1 />} />
+                <Route path="tours/:slug" element={<TourPage />} />
                 <Route path="single-post-1/:id" element={<SinglePostPage1 />} />
                 <Route path="single-post-2/:id" element={<SinglePostPage2 />} />
                 <Route path="about" element={<AboutPage />} />

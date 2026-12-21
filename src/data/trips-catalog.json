@@ -1,0 +1,2732 @@
+{
+  "TRIPS": {
+    "sri-lanka-vip-round-tour": {
+      "slug": "sri-lanka-vip-round-tour",
+      "tabs": "only new popular",
+      "code": "14/RND/V",
+      "title": "Sri Lanka 14-Day VIP Round Tour",
+      "cardTitle": "A story made just for you",
+      "private": true,
+      "country": "Sri Lanka",
+      "region": "Asia",
+      "rating": null,
+      "reviewCount": 0,
+      "duration": 14,
+      "nights": 13,
+      "from": 2970,
+      "was": 0,
+      "start": "Airport pickup",
+      "end": "Airport drop-off",
+      "group": "Private tour",
+      "minAge": null,
+      "style": "VIP Round Tour",
+      "theme": "Culture, wildlife & coast",
+      "physical": null,
+      "photos": 4,
+      "tags": [
+        "sri lanka",
+        "culture",
+        "wildlife",
+        "beach",
+        "tea",
+        "trains",
+        "history",
+        "vip",
+        "private",
+        "sigiriya",
+        "kandy",
+        "ella",
+        "galle",
+        "colombo"
+      ],
+      "headline": "Fourteen days around the island with your own Travel Buddy",
+      "intro": "We are not just a travel company. We are your Travel Buddy in Sri Lanka. We travel with you, support you, and make your journey comfortable, memorable and truly unforgettable.",
+      "more": "Fourteen days and thirteen nights take you from Sigiriya and Kandy through the tea country of Nuwara Eliya and Ella to the beaches of Mirissa, the fort town of Galle and Colombo. Your journey is captured in photos and a short movie, and optional activities are chosen with you each day so the plan always stays relaxed.",
+      "why": [
+        "Sunrise from Pidurangala, then the Lion Rock climb at Sigiriya.",
+        "A jeep safari among wild elephants in Minneriya or Kaudulla, plus an evening safari in Yala.",
+        "The cool hill country, from the Temple of the Tooth in Kandy to tea in Ella.",
+        "A sunset hike up Little Adam’s Peak, with the Nine Arch Bridge as an optional stop.",
+        "Beach days in Mirissa and a walk around the historic Galle Fort.",
+        "Your journey captured in photos and a short movie."
+      ],
+      "buddy": {
+        "title": "Who is your Travel Buddy?",
+        "lead": "More than a driver. More than a guide. Your Travel Buddy is your friend, planner and companion for the whole adventure, the person who makes everything simple so you can focus on the thrill, the views and the people you are with.",
+        "items": [
+          [
+            "pin",
+            "Travels with you all the way",
+            "Your Travel Buddy is with you from the airport to departure, in the vehicle and at every stop."
+          ],
+          [
+            "route",
+            "Plans the adventure with you",
+            "Chooses optional activities with you each day, based on weather, energy and your wishes."
+          ],
+          [
+            "bag",
+            "Takes care of the details",
+            "Helps with activity bookings, timings and coordination with local operators."
+          ],
+          [
+            "globe",
+            "A friend who knows the island",
+            "Shares local stories, food, culture and hidden spots along the way."
+          ],
+          [
+            "spark",
+            "Captures your story",
+            "Records the highlights of your trip for your journey short movie."
+          ],
+          [
+            "chat",
+            "Always a message away",
+            "Support throughout the tour, including on WhatsApp."
+          ]
+        ]
+      },
+      "itinerary": [
+        [
+          "Arrival & Rest in Sigiriya",
+          "Ayubowan, and welcome to Sri Lanka! Your Tripl Travel Buddy greets you at the airport and drives you to Sigiriya in a luxury vehicle. Check in, freshen up and enjoy a full rest day to recover from the flight and get ready for the adventures ahead.",
+          "4-star hotel, Sigiriya",
+          "Airport → Sigiriya",
+          [
+            [
+              "Airport pickup & drive to Sigiriya",
+              "A smooth, comfortable transfer from the airport to your hotel in the cultural triangle.",
+              false
+            ],
+            [
+              "Rest day at the hotel",
+              "No plans, no schedule, just a relaxed day to settle in.",
+              false
+            ]
+          ]
+        ],
+        [
+          "Pidurangala & Lion Rock",
+          "Start before dawn with a sunrise hike up Pidurangala, then climb the legendary Sigiriya Lion Rock, the ancient fortress in the sky. If energy allows, add a peaceful kayaking trip at Thalkote.",
+          "4-star hotel, Sigiriya",
+          "Sigiriya",
+          [
+            [
+              "Sunrise from Pidurangala",
+              "An early morning climb to a rock-top viewpoint with sunrise views and a view across to Sigiriya Rock.",
+              false
+            ],
+            [
+              "Lion Rock climb",
+              "Climb the 5th-century rock fortress, a UNESCO World Heritage Site, to the summit and its ruined palace.",
+              false
+            ],
+            [
+              "Thalkote kayaking",
+              "A peaceful paddle across the water, surrounded by nature.",
+              true
+            ]
+          ]
+        ],
+        [
+          "Safari & Village Life",
+          "Today we head out on a jeep safari in Minneriya or Kaudulla National Park, home to herds of wild elephants. Back in the countryside, enjoy a village tour with a traditional cart ride, then unwind with an optional Ayurvedic spa treatment.",
+          "4-star hotel, Sigiriya",
+          "Sigiriya (local sightseeing)",
+          [
+            [
+              "Minneriya / Kaudulla safari",
+              "A jeep safari to see wild elephants and other wildlife; we choose the park that is best in the season.",
+              false
+            ],
+            [
+              "Village tour / cart ride",
+              "Experience village life, traditional food and a slow bullock cart ride through the countryside.",
+              false
+            ],
+            [
+              "Ayurvedic spa",
+              "A relaxing traditional Ayurvedic treatment to refresh body and mind.",
+              true
+            ]
+          ]
+        ],
+        [
+          "Sigiriya to Kandy",
+          "We head south via the Dambulla Cave Temple, a sacred site of painted caves and golden Buddha statues, with optional stops along the way. Visit a Matale spice garden, then arrive in Kandy for an evening cultural show and, if you wish, a night walk around the lake.",
+          "4-star hotel, Kandy",
+          "Sigiriya → Dambulla → Matale → Kandy",
+          [
+            [
+              "Dambulla Cave Temple",
+              "A famous cave temple complex with centuries-old murals and many Buddha statues.",
+              false
+            ],
+            [
+              "CD River",
+              "An optional river stop on the way to Kandy.",
+              true
+            ],
+            [
+              "Nalanda Gedige",
+              "An ancient stone shrine with a blend of Buddhist and Hindu architecture.",
+              true
+            ],
+            [
+              "Matale Spice Garden",
+              "Walk through a spice garden and learn how cinnamon, cardamom, pepper and herbs are grown and used.",
+              false
+            ],
+            [
+              "Matale Muthumari Amman Kovil",
+              "A brightly painted Hindu temple known for its detailed and colourful gopuram tower.",
+              true
+            ],
+            [
+              "Kandy Cultural Show",
+              "An evening of traditional Kandyan drumming, dance and costume.",
+              false
+            ],
+            [
+              "Kandy night walk",
+              "A relaxed evening stroll around the lake and town centre.",
+              true
+            ]
+          ]
+        ],
+        [
+          "Kandy to Nuwara Eliya",
+          "Begin the morning at the Temple of the Tooth Relic, one of Sri Lanka’s most sacred sites, then climb into the cool hill country. On the way, enjoy the waterfall at Ramboda and an optional visit to the Hanuman Temple, then arrive in Nuwara Eliya for the night.",
+          "4-star hotel, Nuwara Eliya",
+          "Kandy → Nuwara Eliya",
+          [
+            [
+              "Temple of the Tooth Relic",
+              "One of Sri Lanka’s most sacred Buddhist sites, in the UNESCO World Heritage city of Kandy.",
+              false
+            ],
+            [
+              "Hanuman Temple",
+              "A colourful Hindu temple with a large Hanuman statue and views over the valley.",
+              true
+            ],
+            [
+              "Ramboda Falls",
+              "A beautiful waterfall beside the road, great for photographs.",
+              false
+            ],
+            [
+              "Gregory Park night walk",
+              "A cool evening stroll beside Gregory Lake.",
+              true
+            ]
+          ]
+        ],
+        [
+          "Nuwara Eliya to Ella",
+          "Explore “Little England” in the morning, then take one of the most scenic drives in Sri Lanka down to Ella. On the way, visit the Seetha Amman Kovil linked to the Ramayana story, then rest in the evening and enjoy a night walk in Ella town.",
+          "4-star hotel, Ella",
+          "Nuwara Eliya → Ella",
+          [
+            [
+              "Hakgala Garden / Victoria Park",
+              "High-altitude gardens known for flowers, ferns and birdlife.",
+              false
+            ],
+            [
+              "Seetha Amman Kovil",
+              "A colourful Hindu temple associated with the Ramayana legend.",
+              false
+            ],
+            [
+              "Evening rest",
+              "A relaxed evening at the hotel after the scenic drive.",
+              false
+            ],
+            [
+              "Ella night walk",
+              "Cafes, small shops and a lively but relaxed main street.",
+              false
+            ]
+          ]
+        ],
+        [
+          "Ella Adventure Day",
+          "A full day exploring Ella: a classic railway bridge, a visit to a local tea estate and a swim and relax at the Ravana Pool Club. The day ends with an easy hike up Little Adam’s Peak for sunset over the hills.",
+          "4-star hotel, Ella",
+          "Ella (local sightseeing)",
+          [
+            [
+              "Nine Arch Bridge",
+              "A famous colonial-era stone railway bridge surrounded by jungle.",
+              true
+            ],
+            [
+              "Halpe Tea Estate",
+              "Walk among the tea bushes and see how the leaf becomes a cup of Ceylon tea.",
+              false
+            ],
+            [
+              "Asapuwa",
+              "An optional local stop in the Ella area.",
+              true
+            ],
+            [
+              "Ravana Pool Club",
+              "A relaxed spot to unwind with views over the hills.",
+              false
+            ],
+            [
+              "Little Adam’s Peak hike & sunset",
+              "An easy hike with wide views over Ella Gap and a golden sunset.",
+              false
+            ]
+          ]
+        ],
+        [
+          "Ella to Mirissa",
+          "Leave the hills behind, stopping at the powerful Ravana Falls before heading toward the south coast. In the evening, enjoy a safari in Yala National Park before continuing to Mirissa for the night.",
+          "4-star hotel, Mirissa",
+          "Ella → Yala → Mirissa",
+          [
+            [
+              "Ravana Falls",
+              "A wide waterfall by the roadside, linked to the legend of King Ravana.",
+              false
+            ],
+            [
+              "Evening Yala safari",
+              "A jeep safari in Sri Lanka’s best-known national park, famous for leopards and elephants.",
+              false
+            ]
+          ]
+        ],
+        [
+          "Rest Day in Mirissa",
+          "A slow day by the sea. Rest, swim and recharge after the long journey from the hills. If you feel like it, add lunch at Kai Beach, try surfing or visit Dr’s House.",
+          "4-star hotel, Mirissa",
+          "Mirissa",
+          [
+            [
+              "Rest day",
+              "A relaxed day to unwind at the hotel and the beach.",
+              false
+            ],
+            [
+              "Kai Beach, Mirissa (lunch)",
+              "A relaxed beachside lunch stop on the southern coast.",
+              true
+            ],
+            [
+              "Surfing",
+              "Try a surf lesson on the gentle waves of the south coast.",
+              true
+            ],
+            [
+              "Dr’s House",
+              "An optional local stop in Mirissa.",
+              true
+            ]
+          ]
+        ],
+        [
+          "Mirissa to Galle",
+          "We begin with an optional whale or dolphin watching trip, then follow the coast to Galle. Along the way, see the stilt fishermen, visit a cinnamon plantation if you like and watch sea turtles in their natural habitat.",
+          "4-star hotel, Galle",
+          "Mirissa → Galle",
+          [
+            [
+              "Whale / dolphin watching",
+              "A boat trip from the coast to look for whales and dolphins in the Indian Ocean.",
+              true
+            ],
+            [
+              "Stilt fishing",
+              "Watch fishermen balance on wooden poles above the surf.",
+              false
+            ],
+            [
+              "Cinnamon tour",
+              "See how Ceylon cinnamon is grown, peeled and processed.",
+              true
+            ],
+            [
+              "Natural turtle watching",
+              "See sea turtles in their natural coastal habitat.",
+              false
+            ]
+          ]
+        ],
+        [
+          "Galle Coast & Fort",
+          "Today we enjoy the coast around Galle, with a gentle visit to Rumassala and Jungle Beach. Add a coral watching boat ride or a handloom tour, and finish with a visit to the historic Galle Fort.",
+          "4-star hotel, Galle",
+          "Galle (local sightseeing)",
+          [
+            [
+              "Rumassala / Jungle Beach",
+              "A forested hill and a sheltered, quiet cove for a gentle beach break.",
+              false
+            ],
+            [
+              "Coral watching boat ride",
+              "A glass-bottom style boat trip to see coral and colourful fish.",
+              true
+            ],
+            [
+              "Handloom tour",
+              "See traditional handloom weaving and shop for local fabrics.",
+              true
+            ],
+            [
+              "Galle Fort visit",
+              "Stroll the cobbled streets, lighthouse and ramparts of this UNESCO World Heritage fort.",
+              false
+            ]
+          ]
+        ],
+        [
+          "Galle to Colombo",
+          "We leave the south coast and drive to Colombo, with optional stops along the way at the Madu River, a turtle farm and a moonstone mine. In the evening, enjoy the sea breeze at Galle Face Green and a look at the Port City.",
+          "4-star hotel, Colombo",
+          "Galle → Colombo",
+          [
+            [
+              "Madu River boat ride",
+              "A gentle boat trip through mangroves and small islands.",
+              true
+            ],
+            [
+              "Turtle farm",
+              "A visit to a turtle hatchery that protects and releases young sea turtles.",
+              true
+            ],
+            [
+              "Moonstone mining",
+              "See how Sri Lanka’s shimmering moonstone is mined from traditional pits.",
+              true
+            ],
+            [
+              "Galle Face and Port City",
+              "An evening by the sea at Galle Face Green and a stroll through Colombo’s Port City.",
+              false
+            ]
+          ]
+        ],
+        [
+          "Colombo City Day",
+          "Discover Sri Lanka’s capital, from the famous Gangaramaya Temple to the Lotus Tower and the city’s well-known sights. The day ends with Colombo’s lively night life.",
+          "4-star hotel, Colombo",
+          "Colombo (local sightseeing)",
+          [
+            [
+              "Gangaramaya Temple",
+              "A unique Buddhist temple and museum in the heart of Colombo.",
+              false
+            ],
+            [
+              "Colombo Lotus Tower",
+              "South Asia’s tallest tower with views over the city and the coast.",
+              false
+            ],
+            [
+              "Colombo city tour",
+              "A drive past Colombo’s famous places, including colonial buildings, markets and landmarks.",
+              false
+            ],
+            [
+              "Colombo night life",
+              "Enjoy the city’s restaurants, bars and evening atmosphere.",
+              false
+            ]
+          ]
+        ],
+        [
+          "Departure Day",
+          "On your final day, take a relaxed morning in Colombo with some last-minute shopping. Then travel to the airport with plenty of time, with your Travel Buddy beside you until you leave.",
+          "",
+          "Colombo → Airport",
+          [
+            [
+              "Colombo shopping",
+              "Pick up souvenirs and gifts from Colombo’s shops and markets.",
+              false
+            ],
+            [
+              "Departure",
+              "A comfortable transfer to the airport for your flight home.",
+              false
+            ]
+          ]
+        ]
+      ],
+      "included": {
+        "accommodation": [
+          "4-star hotels, bed and breakfast (13 nights)"
+        ],
+        "transport": [
+          "Luxury vehicle (SUV / car)"
+        ],
+        "services": [
+          "Your Travel Buddy",
+          "Captured video of your journey"
+        ],
+        "destinations": [
+          "Sigiriya",
+          "Dambulla",
+          "Matale",
+          "Kandy",
+          "Nuwara Eliya",
+          "Ella",
+          "Yala",
+          "Mirissa",
+          "Galle",
+          "Colombo"
+        ]
+      },
+      "notIncluded": [
+        "Ticket prices and entrance tickets",
+        "Optional activity fees (kayaking, balloon, paragliding, diving, etc.)",
+        "Lunch and extra meals",
+        "Air tickets",
+        "All other expenses not mentioned in the inclusions"
+      ],
+      "optional": [
+        "Thalkote kayaking",
+        "Ayurvedic spa",
+        "CD River",
+        "Nalanda Gedige",
+        "Matale Muthumari Amman Kovil",
+        "Kandy night walk",
+        "Hanuman Temple",
+        "Gregory Park night walk",
+        "Nine Arch Bridge",
+        "Asapuwa",
+        "Kai Beach, Mirissa (lunch)",
+        "Surfing",
+        "Dr’s House",
+        "Whale / dolphin watching",
+        "Cinnamon tour",
+        "Coral watching boat ride",
+        "Handloom tour",
+        "Madu River boat ride",
+        "Turtle farm",
+        "Moonstone mining"
+      ],
+      "know": [
+        [
+          "Is this trip right for you?",
+          [
+            "Optional items depend on how everyone feels. Your Travel Buddy will check with you each day and adjust the plan so that the journey always stays relaxed.",
+            "Day 1 is a full rest day after the flight. Day 2 starts before dawn for the Pidurangala sunrise hike."
+          ]
+        ],
+        [
+          "What’s covered",
+          [
+            "Only the items listed under “Included” are covered. Everything else is not included, including entrance tickets, optional activity fees, lunch and extra meals, and air tickets."
+          ]
+        ],
+        [
+          "Payment",
+          [
+            "30% advance payment is required to confirm the booking.",
+            "The balance can be paid before the start of the tour."
+          ]
+        ],
+        [
+          "Cancellation policy",
+          [
+            "One month before the tour: 100% refund.",
+            "Three weeks before the tour: 75% refund.",
+            "Two weeks before the tour: 50% refund.",
+            "Within one week of the tour: no refund (0%)."
+          ]
+        ],
+        [
+          "Contact your Travel Buddy team",
+          [
+            "WhatsApp: 074 2756842",
+            "Email: triplvoyage@gmail.com",
+            "Website: triplvoyage.com",
+            "Instagram & Facebook: tripl.voyage"
+          ]
+        ]
+      ],
+      "pricing": {
+        "label": "Total package price",
+        "note": "A VIP journey designed around you",
+        "advance": "30% advance payment is required to confirm the booking. The balance can be paid before the start of the tour.",
+        "cancel": [
+          [
+            "One month before the tour",
+            "100% refund"
+          ],
+          [
+            "Three weeks before the tour",
+            "75% refund"
+          ],
+          [
+            "Two weeks before the tour",
+            "50% refund"
+          ],
+          [
+            "Within one week of the tour",
+            "No refund (0%)"
+          ]
+        ]
+      },
+      "contact": {
+        "whatsapp": "074 2756842",
+        "wa": "94742756842",
+        "email": "triplvoyage@gmail.com",
+        "site": "triplvoyage.com",
+        "social": "tripl.voyage"
+      },
+      "give": "We do not just take you to places — we create experiences that stay with you.",
+      "tier": "Private VIP tour",
+      "stays": "4-star hotels",
+      "priceLabel": "Package price",
+      "scene": "sigiriya"
+    },
+    "sri-lanka-14-day-round-tour": {
+      "slug": "sri-lanka-14-day-round-tour",
+      "tabs": "only popular",
+      "code": "14/RND/N",
+      "title": "Sri Lanka 14-Day Round Tour",
+      "cardTitle": "Fourteen days, one island",
+      "private": true,
+      "country": "Sri Lanka",
+      "region": "Asia",
+      "rating": null,
+      "reviewCount": 0,
+      "duration": 14,
+      "nights": 13,
+      "from": 2270,
+      "was": 0,
+      "start": "Airport pickup",
+      "end": "Airport drop-off",
+      "group": "Private tour",
+      "minAge": null,
+      "style": "Round Tour",
+      "theme": "Culture, wildlife & coast",
+      "physical": null,
+      "photos": 4,
+      "tags": [
+        "sri lanka",
+        "culture",
+        "wildlife",
+        "beach",
+        "tea",
+        "trains",
+        "history",
+        "vip",
+        "private",
+        "sigiriya",
+        "kandy",
+        "ella",
+        "galle",
+        "colombo"
+      ],
+      "headline": "Fourteen days around the island with your own Travel Buddy",
+      "intro": "We are not just a travel company. We are your Travel Buddy in Sri Lanka. We travel with you, support you, and make your journey comfortable, memorable and truly unforgettable.",
+      "more": "Fourteen days and thirteen nights take you from Sigiriya and Kandy through the tea country of Nuwara Eliya and Ella to the beaches of Mirissa, the fort town of Galle and Colombo. Your journey is captured in photos and a short movie, and optional activities are chosen with you each day so the plan always stays relaxed.",
+      "why": [
+        "Sunrise from Pidurangala, then the Lion Rock climb at Sigiriya.",
+        "A jeep safari among wild elephants in Minneriya or Kaudulla, plus an evening safari in Yala.",
+        "The cool hill country, from the Temple of the Tooth in Kandy to tea in Ella.",
+        "A sunset hike up Little Adam’s Peak, with the Nine Arch Bridge as an optional stop.",
+        "Beach days in Mirissa and a walk around the historic Galle Fort.",
+        "Your journey captured in photos and a short movie."
+      ],
+      "buddy": {
+        "title": "Who is your Travel Buddy?",
+        "lead": "More than a driver. More than a guide. Your Travel Buddy is your friend, planner and companion for the whole adventure, the person who makes everything simple so you can focus on the thrill, the views and the people you are with.",
+        "items": [
+          [
+            "pin",
+            "Travels with you all the way",
+            "Your Travel Buddy is with you from the airport to departure, in the vehicle and at every stop."
+          ],
+          [
+            "route",
+            "Plans the adventure with you",
+            "Chooses optional activities with you each day, based on weather, energy and your wishes."
+          ],
+          [
+            "bag",
+            "Takes care of the details",
+            "Helps with activity bookings, timings and coordination with local operators."
+          ],
+          [
+            "globe",
+            "A friend who knows the island",
+            "Shares local stories, food, culture and hidden spots along the way."
+          ],
+          [
+            "spark",
+            "Captures your story",
+            "Records the highlights of your trip for your journey short movie."
+          ],
+          [
+            "chat",
+            "Always a message away",
+            "Support throughout the tour, including on WhatsApp."
+          ]
+        ]
+      },
+      "itinerary": [
+        [
+          "Arrival & Rest in Sigiriya",
+          "Ayubowan, and welcome to Sri Lanka! Your Tripl Travel Buddy greets you at the airport and drives you to Sigiriya in a luxury vehicle. Check in, freshen up and enjoy a full rest day to recover from the flight and get ready for the adventures ahead.",
+          "4-star hotel, Sigiriya",
+          "Airport → Sigiriya",
+          [
+            [
+              "Airport pickup & drive to Sigiriya",
+              "A smooth, comfortable transfer from the airport to your hotel in the cultural triangle.",
+              false
+            ],
+            [
+              "Rest day at the hotel",
+              "No plans, no schedule, just a relaxed day to settle in.",
+              false
+            ]
+          ]
+        ],
+        [
+          "Pidurangala & Lion Rock",
+          "Start before dawn with a sunrise hike up Pidurangala, then climb the legendary Sigiriya Lion Rock, the ancient fortress in the sky. If energy allows, add a peaceful kayaking trip at Thalkote.",
+          "4-star hotel, Sigiriya",
+          "Sigiriya",
+          [
+            [
+              "Sunrise from Pidurangala",
+              "An early morning climb to a rock-top viewpoint with sunrise views and a view across to Sigiriya Rock.",
+              false
+            ],
+            [
+              "Lion Rock climb",
+              "Climb the 5th-century rock fortress, a UNESCO World Heritage Site, to the summit and its ruined palace.",
+              false
+            ],
+            [
+              "Thalkote kayaking",
+              "A peaceful paddle across the water, surrounded by nature.",
+              true
+            ]
+          ]
+        ],
+        [
+          "Safari & Village Life",
+          "Today we head out on a jeep safari in Minneriya or Kaudulla National Park, home to herds of wild elephants. Back in the countryside, enjoy a village tour with a traditional cart ride, then unwind with an optional Ayurvedic spa treatment.",
+          "4-star hotel, Sigiriya",
+          "Sigiriya (local sightseeing)",
+          [
+            [
+              "Minneriya / Kaudulla safari",
+              "A jeep safari to see wild elephants and other wildlife; we choose the park that is best in the season.",
+              false
+            ],
+            [
+              "Village tour / cart ride",
+              "Experience village life, traditional food and a slow bullock cart ride through the countryside.",
+              false
+            ],
+            [
+              "Ayurvedic spa",
+              "A relaxing traditional Ayurvedic treatment to refresh body and mind.",
+              true
+            ]
+          ]
+        ],
+        [
+          "Sigiriya to Kandy",
+          "We head south via the Dambulla Cave Temple, a sacred site of painted caves and golden Buddha statues, with optional stops along the way. Visit a Matale spice garden, then arrive in Kandy for an evening cultural show and, if you wish, a night walk around the lake.",
+          "4-star hotel, Kandy",
+          "Sigiriya → Dambulla → Matale → Kandy",
+          [
+            [
+              "Dambulla Cave Temple",
+              "A famous cave temple complex with centuries-old murals and many Buddha statues.",
+              false
+            ],
+            [
+              "CD River",
+              "An optional river stop on the way to Kandy.",
+              true
+            ],
+            [
+              "Nalanda Gedige",
+              "An ancient stone shrine with a blend of Buddhist and Hindu architecture.",
+              true
+            ],
+            [
+              "Matale Spice Garden",
+              "Walk through a spice garden and learn how cinnamon, cardamom, pepper and herbs are grown and used.",
+              false
+            ],
+            [
+              "Matale Muthumari Amman Kovil",
+              "A brightly painted Hindu temple known for its detailed and colourful gopuram tower.",
+              true
+            ],
+            [
+              "Kandy Cultural Show",
+              "An evening of traditional Kandyan drumming, dance and costume.",
+              false
+            ],
+            [
+              "Kandy night walk",
+              "A relaxed evening stroll around the lake and town centre.",
+              true
+            ]
+          ]
+        ],
+        [
+          "Kandy to Nuwara Eliya",
+          "Begin the morning at the Temple of the Tooth Relic, one of Sri Lanka’s most sacred sites, then climb into the cool hill country. On the way, enjoy the waterfall at Ramboda and an optional visit to the Hanuman Temple, then arrive in Nuwara Eliya for the night.",
+          "4-star hotel, Nuwara Eliya",
+          "Kandy → Nuwara Eliya",
+          [
+            [
+              "Temple of the Tooth Relic",
+              "One of Sri Lanka’s most sacred Buddhist sites, in the UNESCO World Heritage city of Kandy.",
+              false
+            ],
+            [
+              "Hanuman Temple",
+              "A colourful Hindu temple with a large Hanuman statue and views over the valley.",
+              true
+            ],
+            [
+              "Ramboda Falls",
+              "A beautiful waterfall beside the road, great for photographs.",
+              false
+            ],
+            [
+              "Gregory Park night walk",
+              "A cool evening stroll beside Gregory Lake.",
+              true
+            ]
+          ]
+        ],
+        [
+          "Nuwara Eliya to Ella",
+          "Explore “Little England” in the morning, then take one of the most scenic drives in Sri Lanka down to Ella. On the way, visit the Seetha Amman Kovil linked to the Ramayana story, then rest in the evening and enjoy a night walk in Ella town.",
+          "4-star hotel, Ella",
+          "Nuwara Eliya → Ella",
+          [
+            [
+              "Hakgala Garden / Victoria Park",
+              "High-altitude gardens known for flowers, ferns and birdlife.",
+              false
+            ],
+            [
+              "Seetha Amman Kovil",
+              "A colourful Hindu temple associated with the Ramayana legend.",
+              false
+            ],
+            [
+              "Evening rest",
+              "A relaxed evening at the hotel after the scenic drive.",
+              false
+            ],
+            [
+              "Ella night walk",
+              "Cafes, small shops and a lively but relaxed main street.",
+              false
+            ]
+          ]
+        ],
+        [
+          "Ella Adventure Day",
+          "A full day exploring Ella: a classic railway bridge, a visit to a local tea estate and a swim and relax at the Ravana Pool Club. The day ends with an easy hike up Little Adam’s Peak for sunset over the hills.",
+          "4-star hotel, Ella",
+          "Ella (local sightseeing)",
+          [
+            [
+              "Nine Arch Bridge",
+              "A famous colonial-era stone railway bridge surrounded by jungle.",
+              true
+            ],
+            [
+              "Halpe Tea Estate",
+              "Walk among the tea bushes and see how the leaf becomes a cup of Ceylon tea.",
+              false
+            ],
+            [
+              "Asapuwa",
+              "An optional local stop in the Ella area.",
+              true
+            ],
+            [
+              "Ravana Pool Club",
+              "A relaxed spot to unwind with views over the hills.",
+              false
+            ],
+            [
+              "Little Adam’s Peak hike & sunset",
+              "An easy hike with wide views over Ella Gap and a golden sunset.",
+              false
+            ]
+          ]
+        ],
+        [
+          "Ella to Mirissa",
+          "Leave the hills behind, stopping at the powerful Ravana Falls before heading toward the south coast. In the evening, enjoy a safari in Yala National Park before continuing to Mirissa for the night.",
+          "4-star hotel, Mirissa",
+          "Ella → Yala → Mirissa",
+          [
+            [
+              "Ravana Falls",
+              "A wide waterfall by the roadside, linked to the legend of King Ravana.",
+              false
+            ],
+            [
+              "Evening Yala safari",
+              "A jeep safari in Sri Lanka’s best-known national park, famous for leopards and elephants.",
+              false
+            ]
+          ]
+        ],
+        [
+          "Rest Day in Mirissa",
+          "A slow day by the sea. Rest, swim and recharge after the long journey from the hills. If you feel like it, add lunch at Kai Beach, try surfing or visit Dr’s House.",
+          "4-star hotel, Mirissa",
+          "Mirissa",
+          [
+            [
+              "Rest day",
+              "A relaxed day to unwind at the hotel and the beach.",
+              false
+            ],
+            [
+              "Kai Beach, Mirissa (lunch)",
+              "A relaxed beachside lunch stop on the southern coast.",
+              true
+            ],
+            [
+              "Surfing",
+              "Try a surf lesson on the gentle waves of the south coast.",
+              true
+            ],
+            [
+              "Dr’s House",
+              "An optional local stop in Mirissa.",
+              true
+            ]
+          ]
+        ],
+        [
+          "Mirissa to Galle",
+          "We begin with an optional whale or dolphin watching trip, then follow the coast to Galle. Along the way, see the stilt fishermen, visit a cinnamon plantation if you like and watch sea turtles in their natural habitat.",
+          "4-star hotel, Galle",
+          "Mirissa → Galle",
+          [
+            [
+              "Whale / dolphin watching",
+              "A boat trip from the coast to look for whales and dolphins in the Indian Ocean.",
+              true
+            ],
+            [
+              "Stilt fishing",
+              "Watch fishermen balance on wooden poles above the surf.",
+              false
+            ],
+            [
+              "Cinnamon tour",
+              "See how Ceylon cinnamon is grown, peeled and processed.",
+              true
+            ],
+            [
+              "Natural turtle watching",
+              "See sea turtles in their natural coastal habitat.",
+              false
+            ]
+          ]
+        ],
+        [
+          "Galle Coast & Fort",
+          "Today we enjoy the coast around Galle, with a gentle visit to Rumassala and Jungle Beach. Add a coral watching boat ride or a handloom tour, and finish with a visit to the historic Galle Fort.",
+          "4-star hotel, Galle",
+          "Galle (local sightseeing)",
+          [
+            [
+              "Rumassala / Jungle Beach",
+              "A forested hill and a sheltered, quiet cove for a gentle beach break.",
+              false
+            ],
+            [
+              "Coral watching boat ride",
+              "A glass-bottom style boat trip to see coral and colourful fish.",
+              true
+            ],
+            [
+              "Handloom tour",
+              "See traditional handloom weaving and shop for local fabrics.",
+              true
+            ],
+            [
+              "Galle Fort visit",
+              "Stroll the cobbled streets, lighthouse and ramparts of this UNESCO World Heritage fort.",
+              false
+            ]
+          ]
+        ],
+        [
+          "Galle to Colombo",
+          "We leave the south coast and drive to Colombo, with optional stops along the way at the Madu River, a turtle farm and a moonstone mine. In the evening, enjoy the sea breeze at Galle Face Green and a look at the Port City.",
+          "4-star hotel, Colombo",
+          "Galle → Colombo",
+          [
+            [
+              "Madu River boat ride",
+              "A gentle boat trip through mangroves and small islands.",
+              true
+            ],
+            [
+              "Turtle farm",
+              "A visit to a turtle hatchery that protects and releases young sea turtles.",
+              true
+            ],
+            [
+              "Moonstone mining",
+              "See how Sri Lanka’s shimmering moonstone is mined from traditional pits.",
+              true
+            ],
+            [
+              "Galle Face and Port City",
+              "An evening by the sea at Galle Face Green and a stroll through Colombo’s Port City.",
+              false
+            ]
+          ]
+        ],
+        [
+          "Colombo City Day",
+          "Discover Sri Lanka’s capital, from the famous Gangaramaya Temple to the Lotus Tower and the city’s well-known sights. The day ends with Colombo’s lively night life.",
+          "4-star hotel, Colombo",
+          "Colombo (local sightseeing)",
+          [
+            [
+              "Gangaramaya Temple",
+              "A unique Buddhist temple and museum in the heart of Colombo.",
+              false
+            ],
+            [
+              "Colombo Lotus Tower",
+              "South Asia’s tallest tower with views over the city and the coast.",
+              false
+            ],
+            [
+              "Colombo city tour",
+              "A drive past Colombo’s famous places, including colonial buildings, markets and landmarks.",
+              false
+            ],
+            [
+              "Colombo night life",
+              "Enjoy the city’s restaurants, bars and evening atmosphere.",
+              false
+            ]
+          ]
+        ],
+        [
+          "Departure Day",
+          "On your final day, take a relaxed morning in Colombo with some last-minute shopping. Then travel to the airport with plenty of time, with your Travel Buddy beside you until you leave.",
+          "",
+          "Colombo → Airport",
+          [
+            [
+              "Colombo shopping",
+              "Pick up souvenirs and gifts from Colombo’s shops and markets.",
+              false
+            ],
+            [
+              "Departure",
+              "A comfortable transfer to the airport for your flight home.",
+              false
+            ]
+          ]
+        ]
+      ],
+      "included": {
+        "accommodation": [
+          "4-star hotel stay, bed and breakfast (13 nights)"
+        ],
+        "transport": [
+          "Comfortable vehicle with driver (SUV / car)"
+        ],
+        "services": [
+          "Travel Buddy – virtual",
+          "Captured video of your journey"
+        ],
+        "destinations": [
+          "Sigiriya",
+          "Dambulla",
+          "Matale",
+          "Kandy",
+          "Nuwara Eliya",
+          "Ella",
+          "Yala",
+          "Mirissa",
+          "Galle",
+          "Colombo"
+        ]
+      },
+      "notIncluded": [
+        "Ticket prices and entrance tickets",
+        "Optional activity fees (kayaking, balloon, paragliding, diving, etc.)",
+        "Lunch and extra meals",
+        "Air tickets",
+        "All other expenses not mentioned in the inclusions"
+      ],
+      "optional": [
+        "Thalkote kayaking",
+        "Ayurvedic spa",
+        "CD River",
+        "Nalanda Gedige",
+        "Matale Muthumari Amman Kovil",
+        "Kandy night walk",
+        "Hanuman Temple",
+        "Gregory Park night walk",
+        "Nine Arch Bridge",
+        "Asapuwa",
+        "Kai Beach, Mirissa (lunch)",
+        "Surfing",
+        "Dr’s House",
+        "Whale / dolphin watching",
+        "Cinnamon tour",
+        "Coral watching boat ride",
+        "Handloom tour",
+        "Madu River boat ride",
+        "Turtle farm",
+        "Moonstone mining"
+      ],
+      "know": [
+        [
+          "Is this trip right for you?",
+          [
+            "Optional items depend on how everyone feels. Your Travel Buddy will check with you each day and adjust the plan so that the journey always stays relaxed.",
+            "Day 1 is a full rest day after the flight. Day 2 starts before dawn for the Pidurangala sunrise hike."
+          ]
+        ],
+        [
+          "What’s covered",
+          [
+            "Only the items listed under “Included” are covered. Everything else is not included, including entrance tickets, optional activity fees, lunch and extra meals, and air tickets."
+          ]
+        ],
+        [
+          "Payment",
+          [
+            "30% advance payment is required to confirm the booking.",
+            "The balance can be paid before the start of the tour."
+          ]
+        ],
+        [
+          "Cancellation policy",
+          [
+            "One month before the tour: 100% refund.",
+            "Three weeks before the tour: 75% refund.",
+            "Two weeks before the tour: 50% refund.",
+            "Within one week of the tour: no refund (0%)."
+          ]
+        ],
+        [
+          "Contact your Travel Buddy team",
+          [
+            "WhatsApp: 074 2756842",
+            "Email: triplvoyage@gmail.com",
+            "Website: triplvoyage.com",
+            "Instagram & Facebook: tripl.voyage"
+          ]
+        ]
+      ],
+      "pricing": {
+        "label": "Total package price",
+        "note": "A journey designed around you",
+        "advance": "30% advance payment is required to confirm the booking. The balance can be paid before the start of the tour.",
+        "cancel": [
+          [
+            "One month before the tour",
+            "100% refund"
+          ],
+          [
+            "Three weeks before the tour",
+            "75% refund"
+          ],
+          [
+            "Two weeks before the tour",
+            "50% refund"
+          ],
+          [
+            "Within one week of the tour",
+            "No refund (0%)"
+          ]
+        ]
+      },
+      "contact": {
+        "whatsapp": "074 2756842",
+        "wa": "94742756842",
+        "email": "triplvoyage@gmail.com",
+        "site": "triplvoyage.com",
+        "social": "tripl.voyage"
+      },
+      "give": "We do not just take you to places — we create experiences that stay with you.",
+      "tier": "Private tour",
+      "stays": "4-star hotels",
+      "priceLabel": "Package price",
+      "scene": "kandy"
+    },
+    "sri-lanka-12-day-adventure-journey": {
+      "country": "Sri Lanka",
+      "region": "Asia",
+      "rating": null,
+      "reviewCount": 0,
+      "private": true,
+      "duration": 12,
+      "nights": 11,
+      "was": 0,
+      "start": "Airport pickup",
+      "end": "Airport drop-off",
+      "group": "Private tour",
+      "minAge": null,
+      "physical": null,
+      "photos": 4,
+      "tags": [
+        "sri lanka",
+        "adventure",
+        "hiking",
+        "wildlife",
+        "beach",
+        "diving",
+        "surfing",
+        "whale watching",
+        "ella",
+        "mirissa",
+        "galle",
+        "colombo",
+        "private"
+      ],
+      "headline": "Sri Lanka’s best adventures with your Travel Buddy",
+      "intro": "Twelve days from Sigiriya to Colombo, packed with adventure: Pidurangala sunrise, hot air ballooning, paragliding, Horton Plains, jet skiing, whale watching, surfing and scuba diving, all at your pace and chosen with your Travel Buddy.",
+      "more": "Choose the Normal Adventure with 3-star hotels or the VIP Adventure with 4-star hotels and a luxury vehicle. Every optional activity is decided on the day, depending on weather, safety conditions and your energy. Activities change with the season and the dates of your trip, so tell us what you would like to try and your Travel Buddy will plan it.",
+      "why": [
+        "Sunrise from Pidurangala, the Sigiriya Rock climb and an optional hot air balloon over the Cultural Triangle.",
+        "Paragliding and a spiral tower climb at Ambuluwawa on the way to the hill country.",
+        "A dawn hike across Horton Plains to World’s End and Baker’s Falls.",
+        "Whale and dolphin watching from Mirissa, then surfing, turtles and stilt fishermen on the way to Galle.",
+        "Scuba diving or snorkelling on the south coast, and paramotoring or jet skiing on the way to Colombo.",
+        "Extra adventures on request, such as rope jumping, waterfall abseiling and white water rafting."
+      ],
+      "buddy": {
+        "title": "Who is your Travel Buddy?",
+        "lead": "More than a driver. More than a guide. Your Travel Buddy is your friend, planner and companion for the whole adventure, the person who makes everything simple so you can focus on the thrill, the views and the people you are with.",
+        "items": [
+          [
+            "pin",
+            "Travels with you all the way",
+            "Your Travel Buddy is with you from the airport to departure, in the vehicle and at every stop."
+          ],
+          [
+            "route",
+            "Plans the adventure with you",
+            "Chooses optional activities with you each day, based on weather, energy and your wishes."
+          ],
+          [
+            "bag",
+            "Takes care of the details",
+            "Helps with activity bookings, timings and coordination with local operators."
+          ],
+          [
+            "globe",
+            "A friend who knows the island",
+            "Shares local stories, food, culture and hidden spots along the way."
+          ],
+          [
+            "spark",
+            "Captures your story",
+            "Records the highlights of your trip for your journey short movie."
+          ],
+          [
+            "chat",
+            "Always a message away",
+            "Support throughout the tour, including on WhatsApp."
+          ]
+        ]
+      },
+      "optional": [
+        "Thalkote kayaking",
+        "Sigiriya cycling",
+        "Sigiriya cart ride",
+        "Dambulla hot air balloon",
+        "Riverston",
+        "Kandy cultural show",
+        "Gem Museum",
+        "Paragliding at Ambuluwawa",
+        "Moon Plains safari",
+        "Jet ski ride",
+        "Nine Arch Bridge",
+        "Little Adam’s Peak",
+        "Ravana Pool Club & Ravana Adventure Park",
+        "Evening Yala safari",
+        "Whale / dolphin watching",
+        "Kai Beach, Mirissa",
+        "Zouk Mirissa",
+        "Surfing",
+        "Scuba diving",
+        "Snorkelling",
+        "Madu River boat ride",
+        "Bentota paramotoring",
+        "Port City kayaking / jet ski"
+      ],
+      "notIncluded": [
+        "Ticket prices and entrance tickets",
+        "Optional activity fees (kayaking, balloon, paragliding, diving, etc.)",
+        "Lunch and extra meals",
+        "Air tickets",
+        "All other expenses not mentioned in the inclusions"
+      ],
+      "contact": {
+        "whatsapp": "074 2756842",
+        "wa": "94742756842",
+        "email": "triplvoyage@gmail.com",
+        "site": "triplvoyage.com",
+        "social": "tripl.voyage"
+      },
+      "give": "We do not just take you to places — we create experiences that stay with you.",
+      "know": [
+        [
+          "Is this trip right for you?",
+          [
+            "Optional activities are decided on the day, depending on weather, safety conditions and your energy. Your Travel Buddy will help you choose.",
+            "Several mornings start very early: Pidurangala on day 2, a balloon flight on day 3 and Horton Plains on day 5. Day 7 is a long travel day.",
+            "Distances and times are approximate road estimates for driving only. Actual times depend on traffic, road conditions and stops, and optional activities add extra time."
+          ]
+        ],
+        [
+          "What’s covered",
+          [
+            "Only the items listed under “Included” are covered. Everything else is not included, including entrance tickets, optional activity fees, lunch and extra meals, and air tickets."
+          ]
+        ],
+        [
+          "Payment",
+          [
+            "30% advance payment is required to confirm the booking.",
+            "The balance can be paid before the start of the tour."
+          ]
+        ],
+        [
+          "Cancellation policy",
+          [
+            "One month before the tour: 100% refund.",
+            "Three weeks before the tour: 75% refund.",
+            "Two weeks before the tour: 50% refund.",
+            "Within one week of the tour: no refund (0%)."
+          ]
+        ],
+        [
+          "Contact your Travel Buddy team",
+          [
+            "WhatsApp: 074 2756842",
+            "Email: triplvoyage@gmail.com",
+            "Website: triplvoyage.com",
+            "Instagram & Facebook: tripl.voyage"
+          ]
+        ]
+      ],
+      "slug": "sri-lanka-12-day-adventure-journey",
+      "tabs": "only popular",
+      "code": "12/ADV",
+      "title": "Sri Lanka 12-Day Adventure Journey",
+      "cardTitle": "Sri Lanka’s best adventures",
+      "from": 2250,
+      "style": "Adventure Round Tour",
+      "theme": "Adventure",
+      "tier": "Private adventure tour",
+      "stays": "3-star or 4-star hotels",
+      "priceLabel": "From",
+      "scene": "ninearch",
+      "itinerary": [
+        [
+          "Arrival & Rest in Sigiriya",
+          "Ayubowan, and welcome to Sri Lanka! Your Tripl Travel Buddy meets you at the airport and drives you in a comfortable vehicle to Sigiriya, the heart of the island’s ancient Cultural Triangle. Today is a full rest day. Check in, recover from the flight and get ready for an adventure-packed week ahead.",
+          "3-star (Normal) or 4-star (VIP) hotel, Sigiriya",
+          "Airport → Sigiriya · Drive ~145 km, ~3 hr 15 min",
+          [
+            [
+              "Airport pickup & transfer to Sigiriya",
+              "A comfortable ride from the airport to Sigiriya, with a stop on the way whenever you need one.",
+              false
+            ],
+            [
+              "Rest day at the hotel",
+              "Relax, unwind and enjoy the quiet countryside setting before the adventure begins.",
+              false
+            ]
+          ],
+          "Arrival day is kept free so you can recover from the flight. Tomorrow starts early with a sunrise hike."
+        ],
+        [
+          "Sigiriya Adventure Day",
+          "Start before dawn with a sunrise hike up Pidurangala Rock, the best place to watch the sun rise over the jungle with Sigiriya Rock in front of you. Later in the day climb the great Sigiriya Rock Fortress itself, then choose from kayaking, cycling and a village cart ride to enjoy the countryside on the water, on two wheels or at a gentler pace.",
+          "3-star (Normal) or 4-star (VIP) hotel, Sigiriya",
+          "Sigiriya · Drive ~30 km, ~1 hr",
+          [
+            [
+              "Sunrise at Pidurangala",
+              "An early-morning hike to a rocky summit with the best sunrise view of Sigiriya Rock and the surrounding jungle.",
+              false
+            ],
+            [
+              "Sigiriya Rock climb",
+              "Climb the steps to the top of the 5th-century rock fortress, a UNESCO World Heritage Site, for panoramic views.",
+              false
+            ],
+            [
+              "Thalkote kayaking",
+              "Paddle across calm water with countryside views, a fun and relaxed way to see the area.",
+              true
+            ],
+            [
+              "Sigiriya cycling",
+              "Cycle through villages, paddy fields and jungle trails around Sigiriya.",
+              true
+            ],
+            [
+              "Sigiriya cart ride",
+              "A traditional village cart ride through the countryside.",
+              true
+            ]
+          ],
+          "Both climbs start early and include many steps. Bring water, a hat and sturdy shoes. Optional activities depend on energy and weather."
+        ],
+        [
+          "Sigiriya to Kandy",
+          "Rise early for the chance to see the Cultural Triangle from above on a hot air balloon flight, then visit the famous Dambulla Cave Temple with its golden Buddha statues and painted caves. Continue to Kandy with an optional detour to the misty viewpoints of Riverston. In the evening enjoy a Kandyan cultural show and a relaxed night walk around the city.",
+          "3-star (Normal) or 4-star (VIP) hotel, Kandy",
+          "Sigiriya → Dambulla → Kandy · Drive ~100 km, ~3 hr 30 min",
+          [
+            [
+              "Dambulla hot air balloon",
+              "Float over forests, lakes and ancient sites at sunrise, a once-in-a-lifetime view of the Cultural Triangle.",
+              true
+            ],
+            [
+              "Dambulla Cave Temple",
+              "A UNESCO World Heritage cave temple complex filled with golden Buddha statues and colourful murals.",
+              false
+            ],
+            [
+              "Riverston",
+              "A scenic viewpoint in the Knuckles range, often called “Mini World’s End”, with cool air and sweeping valley views.",
+              true
+            ],
+            [
+              "Kandy cultural show",
+              "An evening of traditional Kandyan drumming, dance and fire-walking.",
+              true
+            ],
+            [
+              "Kandy night walk",
+              "A relaxed walk around the lit-up lake and town centre.",
+              false
+            ]
+          ],
+          "Balloon flights depend on weather and an early start. Riverston adds a long detour (about 70 km), so it is only included if time and energy allow."
+        ],
+        [
+          "Kandy to Nuwara Eliya",
+          "Begin the day at the Temple of the Tooth Relic, one of the most sacred Buddhist sites in Sri Lanka, with an optional stop at a gem museum. Then head for the adventure at Ambuluwawa, where you can climb the spiral tower for sweeping 360-degree views or fly above the hills on a paraglide. Finish with the beautiful Ramboda Falls on the road up to cool, misty Nuwara Eliya.",
+          "3-star (Normal) or 4-star (VIP) hotel, Nuwara Eliya",
+          "Kandy → Ambuluwawa → Nuwara Eliya · Drive ~105 km, ~4 hr 30 min",
+          [
+            [
+              "Temple of the Tooth Relic",
+              "The sacred temple in Kandy that houses a relic of the Buddha, set beside the city lake.",
+              false
+            ],
+            [
+              "Gem Museum",
+              "Learn how Sri Lanka’s precious gems are mined, cut and polished.",
+              true
+            ],
+            [
+              "Ambuluwawa tower climb",
+              "Climb the spiral tower on the hilltop for 360-degree views over the hills.",
+              false
+            ],
+            [
+              "Paragliding at Ambuluwawa",
+              "Take off from the hilltop and glide over the green valleys with a trained pilot.",
+              true
+            ],
+            [
+              "Ramboda Falls",
+              "A beautiful waterfall beside the road to Nuwara Eliya, great for photographs.",
+              false
+            ]
+          ],
+          "Paragliding is weather-dependent and carried out by trained pilots. Nuwara Eliya is much cooler, so pack warm layers."
+        ],
+        [
+          "Horton Plains & Nuwara Eliya",
+          "An early start takes you to Horton Plains National Park for a spectacular hike across misty grasslands to World’s End, a sheer cliff drop with views across the south of the island, and Baker’s Falls. Return to Nuwara Eliya for the afternoon, with optional adventures such as a Moon Plains jeep safari and a jet ski ride on the lake.",
+          "3-star (Normal) or 4-star (VIP) hotel, Nuwara Eliya",
+          "Nuwara Eliya → Horton Plains → back · Drive ~70 km, ~2 hr 30 min",
+          [
+            [
+              "Horton Plains hike",
+              "A scenic loop walk through cloud forest and grasslands to World’s End and Baker’s Falls.",
+              false
+            ],
+            [
+              "Moon Plains safari",
+              "A jeep ride across the open highland plains with sweeping views.",
+              true
+            ],
+            [
+              "Jet ski ride",
+              "A fast and fun ride on the lake in Nuwara Eliya.",
+              true
+            ]
+          ],
+          "The Horton Plains hike starts very early (mornings are clearest) and the weather can be chilly. Bring a warm jacket, water and good shoes."
+        ],
+        [
+          "Nuwara Eliya to Ella",
+          "Travel through spectacular tea country to Ella, stopping at Ravana Falls on the way. In Ella, choose from the iconic Nine Arch Bridge, the easy climb of Little Adam’s Peak and the thrills of Ravana Adventure Park. End the day with a relaxed night walk through Ella’s cafes and lights.",
+          "3-star (Normal) or 4-star (VIP) hotel, Ella",
+          "Nuwara Eliya → Ella · Drive ~70 km, ~3 hr",
+          [
+            [
+              "Ravana Falls",
+              "A wide waterfall right by the roadside, linked to the legend of King Ravana.",
+              false
+            ],
+            [
+              "Nine Arch Bridge",
+              "A famous colonial-era stone railway bridge surrounded by jungle, loved by photographers.",
+              true
+            ],
+            [
+              "Little Adam’s Peak",
+              "An easy hike with wide views over Ella Gap.",
+              true
+            ],
+            [
+              "Ravana Pool Club & Ravana Adventure Park",
+              "A pool club and an adventure park with activities for thrill-seekers.",
+              true
+            ],
+            [
+              "Ella night walk",
+              "Cafes, bars and a lively but relaxed atmosphere along Ella’s main street.",
+              false
+            ]
+          ],
+          "Optional activities in Ella depend on time, weather and energy, so we choose together on the day."
+        ],
+        [
+          "Ella to Mirissa",
+          "A slower start after yesterday’s activities, with a rest at the hotel. Before leaving the hills, we make a stop at Ravana Falls. On the way to the coast you can add an evening safari in Yala National Park, then continue to the beach town of Mirissa for the night.",
+          "3-star (Normal) or 4-star (VIP) hotel, Mirissa",
+          "Ella → Mirissa · Drive ~175 km, ~3 hr 30 min",
+          [
+            [
+              "Morning rest",
+              "A relaxed morning at the hotel with breakfast and no schedule.",
+              false
+            ],
+            [
+              "Ravana Falls",
+              "A last stop at the roadside waterfall before heading down to the south coast.",
+              false
+            ],
+            [
+              "Evening Yala safari",
+              "A late-afternoon jeep safari in Yala National Park, one of the best places in Sri Lanka to look for leopards and elephants.",
+              true
+            ],
+            [
+              "Arrival in Mirissa",
+              "Check in and relax in the beach town after the long drive.",
+              false
+            ]
+          ],
+          "This is a long travel day. Adding the Yala safari makes it considerably longer (about 265 km and 6 hours of driving plus safari time), so we decide on the day depending on timing."
+        ],
+        [
+          "Mirissa Beach Day",
+          "A day built around the sea. Head out early on a boat in search of blue whales and dolphins, then spend the day on the beach. In the evening, enjoy a meal on the beach and a night out at one of Mirissa’s well-known beachfront venues.",
+          "3-star (Normal) or 4-star (VIP) hotel, Mirissa",
+          "Mirissa · Drive ~15 km, ~30 min",
+          [
+            [
+              "Whale / dolphin watching",
+              "A boat trip from Mirissa to look for blue whales, dolphins and other marine life.",
+              true
+            ],
+            [
+              "Kai Beach, Mirissa",
+              "A relaxed beachfront spot for food, drinks and sunset.",
+              true
+            ],
+            [
+              "Zouk Mirissa",
+              "A lively beachfront venue for an evening out.",
+              true
+            ]
+          ],
+          "Whale and dolphin sightings depend on the season and sea conditions. Boat departures are early in the morning."
+        ],
+        [
+          "Mirissa to Galle",
+          "Start with a surf session on the south coast, then move on to meet sea turtles and see the famous stilt fishermen at work. Arrive in Galle in time for a night walk along the ramparts and cobbled streets of Galle Fort.",
+          "3-star (Normal) or 4-star (VIP) hotel, Galle",
+          "Mirissa → Galle · Drive ~60 km, ~1 hr 30 min",
+          [
+            [
+              "Surfing",
+              "A beginner-friendly surf session at a local surf school.",
+              true
+            ],
+            [
+              "Turtle watching",
+              "See sea turtles up close and learn about their protection.",
+              false
+            ],
+            [
+              "Stilt fishing",
+              "Watch the traditional fishermen perched on poles in the sea, one of Sri Lanka’s most iconic sights.",
+              false
+            ],
+            [
+              "Galle Fort night walk",
+              "Stroll the lit-up ramparts, cobbled streets and old Dutch buildings.",
+              false
+            ]
+          ],
+          "Surf conditions change by season and by beach, so your Travel Buddy picks the best spot on the day."
+        ],
+        [
+          "Galle Water Adventure",
+          "A day for the underwater world. Try scuba diving or snorkelling on the south coast, depending on your experience and the sea conditions. Spend the evening resting and enjoying Galle at your own pace.",
+          "3-star (Normal) or 4-star (VIP) hotel, Galle",
+          "Galle · Drive ~20 km, ~45 min",
+          [
+            [
+              "Scuba diving",
+              "Dive with a certified instructor, suitable for beginners and experienced divers.",
+              true
+            ],
+            [
+              "Snorkelling",
+              "Swim over shallow reefs and see tropical fish in the clear water.",
+              true
+            ],
+            [
+              "Evening rest",
+              "A relaxed evening at the hotel or in Galle Fort.",
+              false
+            ]
+          ],
+          "Diving and snorkelling depend on sea conditions, season and the safety briefing of the dive centre."
+        ],
+        [
+          "Galle to Colombo",
+          "Travel up the west coast with plenty of adventure options on the way: a boat ride on the Madu River, paramotoring above Bentota and, once in Colombo, kayaking or jet skiing at Port City. End the day with a relaxed night walk through the capital.",
+          "3-star (Normal) or 4-star (VIP) hotel, Colombo",
+          "Galle → Colombo · Drive ~125 km, ~2 hr 30 min",
+          [
+            [
+              "Madu River boat ride",
+              "A boat ride through mangroves and islands on the Madu River.",
+              true
+            ],
+            [
+              "Bentota paramotoring",
+              "Fly over the beach and the Bentota river in a motorised paraglider with a pilot.",
+              true
+            ],
+            [
+              "Port City kayaking / jet ski",
+              "Paddle or race across the water beside Colombo’s new Port City.",
+              true
+            ],
+            [
+              "Colombo night walk",
+              "Stroll through the city’s lights, seafront and food stalls.",
+              false
+            ]
+          ],
+          "Paramotoring and water sports depend on weather and wind, and are carried out by trained operators."
+        ],
+        [
+          "Colombo & Departure",
+          "On your last day, take things easy. Do some last-minute shopping for souvenirs, tea and spices, then relax before your transfer to the airport. Your Travel Buddy will make sure you reach the airport with plenty of time. We hope you leave with a full camera roll and a story to tell.",
+          "",
+          "Colombo → Airport · Drive ~35 km, ~1 hr",
+          [
+            [
+              "Shopping",
+              "Pick up souvenirs, tea, spices and handicrafts to take home.",
+              false
+            ],
+            [
+              "Airport departure",
+              "A comfortable transfer to Katunayake airport for your departure.",
+              false
+            ]
+          ],
+          "We build in plenty of buffer time for the airport transfer so your last day is stress-free. Departure day: no overnight stay."
+        ]
+      ],
+      "included": {
+        "accommodation": [
+          "Normal Adventure: 3-star hotels (11 nights)",
+          "VIP Adventure: 4-star hotels (11 nights)"
+        ],
+        "transport": [
+          "Normal Adventure: comfortable vehicle with driver",
+          "VIP Adventure: luxury vehicle with driver"
+        ],
+        "services": [
+          "Normal Adventure: Travel Buddy – virtual",
+          "VIP Adventure: Travel Buddy and a journey short movie"
+        ],
+        "destinations": [
+          "Sigiriya",
+          "Dambulla",
+          "Kandy",
+          "Ambuluwawa",
+          "Nuwara Eliya",
+          "Horton Plains",
+          "Ella",
+          "Mirissa",
+          "Galle",
+          "Colombo"
+        ]
+      },
+      "pricing": {
+        "label": "Total package price",
+        "note": "Choose the Normal Adventure or the VIP Adventure",
+        "advance": "30% advance payment is required to confirm the booking. The balance can be paid before the start of the tour.",
+        "cancel": [
+          [
+            "One month before the tour",
+            "100% refund"
+          ],
+          [
+            "Three weeks before the tour",
+            "75% refund"
+          ],
+          [
+            "Two weeks before the tour",
+            "50% refund"
+          ],
+          [
+            "Within one week of the tour",
+            "No refund (0%)"
+          ]
+        ],
+        "tiers": [
+          {
+            "name": "Normal Adventure",
+            "price": 2250,
+            "note": "A Normal Adventure journey designed around you",
+            "inc": [
+              "Comfortable vehicle with driver",
+              "3-star hotels",
+              "Travel Buddy – virtual"
+            ]
+          },
+          {
+            "name": "VIP Adventure",
+            "price": 2670,
+            "note": "A VIP Adventure journey designed around you",
+            "inc": [
+              "Luxury vehicle with driver",
+              "4-star hotels",
+              "Travel Buddy",
+              "Journey short movie"
+            ]
+          }
+        ]
+      },
+      "distance": {
+        "title": "Distance & travel time",
+        "lead": "Day-wise road distance and driving time",
+        "rows": [
+          [
+            "01",
+            "Airport → Sigiriya",
+            "~145 km",
+            "~3 hr 15 min",
+            "Via Dambulla, stops as needed"
+          ],
+          [
+            "02",
+            "Sigiriya (local)",
+            "~30 km",
+            "~1 hr",
+            "Pidurangala, Sigiriya Rock and activities"
+          ],
+          [
+            "03",
+            "Sigiriya → Dambulla → Kandy",
+            "~100 km",
+            "~3 hr 30 min",
+            "Riverston detour (optional) adds ~70 km"
+          ],
+          [
+            "04",
+            "Kandy → Ambuluwawa → Nuwara Eliya",
+            "~105 km",
+            "~4 hr 30 min",
+            "Includes the Ambuluwawa detour; winding hill roads"
+          ],
+          [
+            "05",
+            "Nuwara Eliya → Horton Plains → back",
+            "~70 km",
+            "~2 hr 30 min",
+            "Early start; narrow, winding road to Horton Plains"
+          ],
+          [
+            "06",
+            "Nuwara Eliya → Ella",
+            "~70 km",
+            "~3 hr",
+            "Ravana Falls on the way, plus local drives in Ella"
+          ],
+          [
+            "07",
+            "Ella → Mirissa",
+            "~175 km",
+            "~3 hr 30 min",
+            "With the optional Yala safari: ~265 km / ~6 hr + safari time"
+          ],
+          [
+            "08",
+            "Mirissa (local)",
+            "~15 km",
+            "~30 min",
+            "Whale watching starts from Mirissa harbour"
+          ],
+          [
+            "09",
+            "Mirissa → Galle",
+            "~60 km",
+            "~1 hr 30 min",
+            "Includes turtle and stilt-fishing stops"
+          ],
+          [
+            "10",
+            "Galle (local)",
+            "~20 km",
+            "~45 min",
+            "Diving and snorkelling sites near Galle"
+          ],
+          [
+            "11",
+            "Galle → Colombo",
+            "~125 km",
+            "~2 hr 30 min",
+            "Madu River and Bentota stops add time"
+          ],
+          [
+            "12",
+            "Colombo → Airport",
+            "~35 km",
+            "~1 hr",
+            "Leave early to allow for traffic"
+          ]
+        ],
+        "total": [
+          "Total (approx.)",
+          "~950 km",
+          "~27 hr",
+          "Over 12 days"
+        ],
+        "note": "Distances and times are approximate road estimates for driving only. Actual times depend on traffic, road conditions and stops, and optional activities add extra time."
+      },
+      "extras": {
+        "title": "More adventures available",
+        "lead": "We can add more adventure activities to this itinerary based on your requirements. These activities change with the season and the dates of your trip, so tell us what you would like to try and your Travel Buddy will plan it.",
+        "items": [
+          [
+            "Laxapana Rope Jumping",
+            "Sri Lanka’s most famous adventure activity: a thrilling jump with a rope from a high platform above the valley.",
+            "Depends on the dates"
+          ],
+          [
+            "Laxapana Waterfall Abseiling",
+            "Abseil down the side of a tall waterfall, guided and secured by trained instructors.",
+            "Depends on the dates"
+          ],
+          [
+            "Kitulgala White Water Rafting",
+            "Raft through the rapids of the Kelani River, a classic Sri Lankan adventure for groups.",
+            "Season dependent"
+          ],
+          [
+            "Trincomalee Scuba Diving & Snorkelling",
+            "Explore the clear waters and reefs of Sri Lanka’s east coast.",
+            "Season dependent"
+          ],
+          [
+            "Arugam Bay Surfing",
+            "Ride the waves at one of Sri Lanka’s best-known surf spots on the east coast.",
+            "Season dependent"
+          ]
+        ],
+        "note": "Availability changes by season. Laxapana rope jumping and waterfall abseiling depend on the dates. Share your preferred activities and we will plan the route around them."
+      }
+    },
+    "sri-lanka-7-day-vip-round-tour": {
+      "country": "Sri Lanka",
+      "region": "Asia",
+      "rating": null,
+      "reviewCount": 0,
+      "private": true,
+      "duration": 7,
+      "nights": 6,
+      "was": 0,
+      "start": "Airport pickup",
+      "end": "Airport drop-off",
+      "group": "Private tour",
+      "minAge": null,
+      "physical": null,
+      "photos": 4,
+      "tags": [
+        "sri lanka",
+        "culture",
+        "beach",
+        "tea",
+        "trains",
+        "history",
+        "private",
+        "sigiriya",
+        "kandy",
+        "ella",
+        "galle"
+      ],
+      "headline": "One week around the island with your own Travel Buddy",
+      "intro": "We are not just a travel company. We are your Travel Buddy in Sri Lanka. We travel with you, support you, and make your journey comfortable, memorable and truly unforgettable.",
+      "more": "Seven days and six nights take you from Sigiriya and Kandy through the tea country of Nuwara Eliya and Ella to the southern coast at Galle. Optional experiences are chosen with your Travel Buddy each day, depending on how everyone feels.",
+      "why": [
+        "Sunrise from Pidurangala, then the Sigiriya Rock climb.",
+        "The Dambulla Cave Temple and a Matale spice garden on the way to Kandy.",
+        "The Temple of the Tooth Relic and the cool hill country around Nuwara Eliya.",
+        "Nine Arch Bridge and Little Adam’s Peak as optional stops in Ella.",
+        "Ravana Falls and the southern coast, ending with a walk around Galle Fort.",
+        "Your Travel Buddy beside you from the airport to departure."
+      ],
+      "buddy": {
+        "title": "Who is your Travel Buddy?",
+        "lead": "More than a driver. More than a guide. Your Travel Buddy is your friend, planner and companion for the whole adventure, the person who makes everything simple so you can focus on the thrill, the views and the people you are with.",
+        "items": [
+          [
+            "pin",
+            "Travels with you all the way",
+            "Your Travel Buddy is with you from the airport to departure, in the vehicle and at every stop."
+          ],
+          [
+            "route",
+            "Plans the adventure with you",
+            "Chooses optional activities with you each day, based on weather, energy and your wishes."
+          ],
+          [
+            "bag",
+            "Takes care of the details",
+            "Helps with activity bookings, timings and coordination with local operators."
+          ],
+          [
+            "globe",
+            "A friend who knows the island",
+            "Shares local stories, food, culture and hidden spots along the way."
+          ],
+          [
+            "spark",
+            "Captures your story",
+            "Records the highlights of your trip for your journey short movie."
+          ],
+          [
+            "chat",
+            "Always a message away",
+            "Support throughout the tour, including on WhatsApp."
+          ]
+        ]
+      },
+      "optional": [
+        "Thalkote kayaking",
+        "Village tour",
+        "Matale Muthumari Amman Kovil",
+        "Cultural Show",
+        "Kandy night walk",
+        "Peradeniya Royal Botanical Garden",
+        "Labookellie Tea Estate",
+        "Gregory Park / Victoria Park",
+        "Hakgala Garden",
+        "Nine Arch Bridge",
+        "Little Adam’s Peak",
+        "Kai Beach, Mirissa",
+        "Coconut Tree Hill",
+        "Stilt fishing",
+        "Natural turtle watching",
+        "Hikkaduwa turtle watching"
+      ],
+      "notIncluded": [
+        "Ticket prices and entrance tickets",
+        "Optional activity fees (kayaking, balloon, paragliding, diving, etc.)",
+        "Lunch and extra meals",
+        "Air tickets",
+        "All other expenses not mentioned in the inclusions"
+      ],
+      "contact": {
+        "whatsapp": "074 2756842",
+        "wa": "94742756842",
+        "email": "triplvoyage@gmail.com",
+        "site": "triplvoyage.com",
+        "social": "tripl.voyage"
+      },
+      "give": "We do not just take you to places — we create experiences that stay with you.",
+      "know": [
+        [
+          "Is this trip right for you?",
+          [
+            "Optional items depend on how everyone feels. Your Travel Buddy will check with you each day and adjust the plan so that the journey always stays relaxed.",
+            "Day 1 is a full rest day after the flight. Day 2 starts before dawn for the Pidurangala sunrise hike."
+          ]
+        ],
+        [
+          "What’s covered",
+          [
+            "Only the items listed under “Included” are covered. Everything else is not included, including entrance tickets, optional activity fees, lunch and extra meals, and air tickets."
+          ]
+        ],
+        [
+          "Payment",
+          [
+            "30% advance payment is required to confirm the booking.",
+            "The balance can be paid before the start of the tour."
+          ]
+        ],
+        [
+          "Cancellation policy",
+          [
+            "One month before the tour: 100% refund.",
+            "Three weeks before the tour: 75% refund.",
+            "Two weeks before the tour: 50% refund.",
+            "Within one week of the tour: no refund (0%)."
+          ]
+        ],
+        [
+          "Contact your Travel Buddy team",
+          [
+            "WhatsApp: 074 2756842",
+            "Email: triplvoyage@gmail.com",
+            "Website: triplvoyage.com",
+            "Instagram & Facebook: tripl.voyage"
+          ]
+        ]
+      ],
+      "slug": "sri-lanka-7-day-vip-round-tour",
+      "tabs": "only new popular",
+      "code": "7/RND/V",
+      "title": "Sri Lanka 7-Day VIP Round Tour",
+      "cardTitle": "A week made just for you",
+      "from": 1450,
+      "style": "VIP Round Tour",
+      "theme": "Culture, tea & coast",
+      "tier": "Private VIP tour",
+      "stays": "4-star hotels",
+      "priceLabel": "Package price",
+      "scene": "tea",
+      "itinerary": [
+        [
+          "Arrival & Rest in Sigiriya",
+          "Ayubowan, and welcome to Sri Lanka! Your Tripl Travel Buddy greets you at the airport and drives you to Sigiriya in a luxury vehicle. Check in, freshen up and enjoy a full rest day to recover from the flight and get ready for the adventures ahead.",
+          "4-star, Sigiriya",
+          "Airport → Sigiriya",
+          [
+            [
+              "Airport pickup & drive to Sigiriya",
+              "A smooth, comfortable transfer from the airport to your hotel in the cultural triangle.",
+              false
+            ],
+            [
+              "Rest day at the hotel",
+              "No plans, no schedule, just a relaxed day to settle in.",
+              false
+            ]
+          ]
+        ],
+        [
+          "Sigiriya Adventure Day",
+          "Start before dawn with a sunrise hike up Pidurangala, then climb the legendary Sigiriya Rock, the ancient “Lion Rock” fortress. If energy allows, add a kayaking trip at Thalkote and a village tour to see rural Sri Lankan life up close.",
+          "4-star, Sigiriya",
+          "Sigiriya",
+          [
+            [
+              "Sunrise at Pidurangala",
+              "An early morning climb to a rock-top viewpoint with sunrise views across the plains and a view of Sigiriya Rock.",
+              false
+            ],
+            [
+              "Sigiriya Rock climb",
+              "Climb the 5th-century rock fortress, a UNESCO World Heritage Site, to the summit and its ruined palace.",
+              false
+            ],
+            [
+              "Thalkote kayaking",
+              "A peaceful paddle across the water, surrounded by nature.",
+              true
+            ],
+            [
+              "Village tour",
+              "Meet local families and experience village life, traditional food and the countryside.",
+              true
+            ]
+          ]
+        ],
+        [
+          "Sigiriya to Kandy",
+          "We head south via the Dambulla Cave Temple, a sacred site of painted caves and golden Buddha statues, then stop at a Matale spice garden. After arriving in Kandy, you can add the colourful Muthumari Amman Kovil in Matale, an evening cultural show and a Kandy night walk.",
+          "4-star, Kandy",
+          "Sigiriya → Dambulla → Matale → Kandy",
+          [
+            [
+              "Dambulla Temple",
+              "A famous cave temple complex with centuries-old murals and many Buddha statues.",
+              false
+            ],
+            [
+              "Matale Spice Gardens",
+              "Walk through a spice garden and learn how cinnamon, cardamom, pepper and herbs are grown and used.",
+              false
+            ],
+            [
+              "Matale Muthumari Amman Kovil",
+              "A brightly painted Hindu temple known for its detailed and colourful gopuram tower.",
+              true
+            ],
+            [
+              "Cultural Show",
+              "An evening of traditional Kandyan drumming, dance and costume.",
+              true
+            ],
+            [
+              "Kandy night walk",
+              "A relaxed evening stroll around the lake and town centre.",
+              true
+            ]
+          ]
+        ],
+        [
+          "Kandy to Nuwara Eliya",
+          "Begin the morning at the Temple of the Tooth Relic and a gem museum, then climb into the cool hill country. On the way, enjoy the waterfall at Ramboda and, if you wish, stop at a botanical garden and a working tea estate before arriving in Nuwara Eliya for the night.",
+          "4-star, Nuwara Eliya",
+          "Kandy → Nuwara Eliya",
+          [
+            [
+              "Temple of the Tooth Relic",
+              "One of Sri Lanka’s most sacred Buddhist sites, in the UNESCO World Heritage city of Kandy.",
+              false
+            ],
+            [
+              "Gem museum",
+              "Discover how Sri Lanka’s precious gems are mined, cut and polished.",
+              false
+            ],
+            [
+              "Peradeniya Royal Botanical Garden",
+              "Spacious gardens known for their orchids, palm avenues and giant trees.",
+              true
+            ],
+            [
+              "Ramboda Falls",
+              "A beautiful waterfall beside the road, great for photographs.",
+              false
+            ],
+            [
+              "Labookellie Tea Estate",
+              "Walk among the tea bushes and see how the leaf becomes a cup of Ceylon tea.",
+              true
+            ]
+          ]
+        ],
+        [
+          "Nuwara Eliya to Ella",
+          "Explore “Little England” in the morning, with its colonial-era parks and the Old Post Office, and visit the Seetha Amman Temple linked to the Ramayana story. Then take one of the most scenic drives in Sri Lanka down to Ella, with optional views at Nine Arch Bridge and Little Adam’s Peak and a relaxed evening in town.",
+          "4-star, Ella",
+          "Nuwara Eliya → Ella",
+          [
+            [
+              "Gregory Park / Victoria Park",
+              "Nuwara Eliya’s well-kept gardens, popular for flowers and birdlife.",
+              true
+            ],
+            [
+              "Hakgala Garden",
+              "A high-altitude botanical garden beneath the Hakgala rock.",
+              true
+            ],
+            [
+              "Old Post Office",
+              "A charming red-brick colonial-style building, a landmark of Nuwara Eliya.",
+              false
+            ],
+            [
+              "Seetha Amman Temple",
+              "A colourful Hindu temple associated with the Ramayana legend.",
+              false
+            ],
+            [
+              "Nine Arch Bridge",
+              "A famous colonial-era stone railway bridge surrounded by jungle.",
+              true
+            ],
+            [
+              "Little Adam’s Peak",
+              "An easy hike with wide views over Ella Gap.",
+              true
+            ],
+            [
+              "Ella night walk",
+              "Cafes, small shops and a lively but relaxed main street.",
+              false
+            ]
+          ]
+        ],
+        [
+          "Ella to Galle",
+          "Leave the hills behind, stopping at the powerful Ravana Falls before driving to the southern coast. Along the coast, choose from optional stops including Kai Beach in Mirissa, Coconut Tree Hill, stilt fishermen and a natural turtle watching spot, then end the day with a walk around Galle Fort.",
+          "4-star, Galle",
+          "Ella → Galle",
+          [
+            [
+              "Ravana Falls",
+              "A wide waterfall by the roadside, linked to the legend of King Ravana.",
+              false
+            ],
+            [
+              "Kai Beach, Mirissa",
+              "A relaxed beach stop on the southern coast.",
+              true
+            ],
+            [
+              "Coconut Tree Hill",
+              "A famous hilltop of coconut palms above the ocean, a favourite spot for photographs.",
+              true
+            ],
+            [
+              "Stilt fishing",
+              "Watch fishermen balance on wooden poles above the surf.",
+              true
+            ],
+            [
+              "Natural turtle watching",
+              "See sea turtles in their natural coastal habitat.",
+              true
+            ],
+            [
+              "Galle Fort night walk",
+              "Stroll the cobbled streets, lighthouse and ramparts of this UNESCO World Heritage fort in the evening.",
+              false
+            ]
+          ]
+        ],
+        [
+          "Turtles & Departure",
+          "On your final day, enjoy a relaxed morning in Galle with an optional visit to see sea turtles at Hikkaduwa. Then rest, relax and travel to the airport with plenty of time, with your Travel Buddy beside you until you leave.",
+          "",
+          "Galle → Hikkaduwa → Airport",
+          [
+            [
+              "Hikkaduwa turtle watching",
+              "See sea turtles at one of the island’s best-known turtle spots.",
+              true
+            ],
+            [
+              "Rest and departure",
+              "A slow final morning, then a comfortable transfer to the airport.",
+              false
+            ]
+          ]
+        ]
+      ],
+      "included": {
+        "accommodation": [
+          "4-star hotel stay, bed and breakfast (6 nights)"
+        ],
+        "transport": [
+          "Luxury vehicle with driver"
+        ],
+        "services": [
+          "Your Travel Buddy"
+        ],
+        "destinations": [
+          "Sigiriya",
+          "Dambulla",
+          "Matale",
+          "Kandy",
+          "Nuwara Eliya",
+          "Ella",
+          "Galle",
+          "Hikkaduwa"
+        ]
+      },
+      "pricing": {
+        "label": "Total package price",
+        "note": "A VIP journey designed around you",
+        "advance": "30% advance payment is required to confirm the booking. The balance can be paid before the start of the tour.",
+        "cancel": [
+          [
+            "One month before the tour",
+            "100% refund"
+          ],
+          [
+            "Three weeks before the tour",
+            "75% refund"
+          ],
+          [
+            "Two weeks before the tour",
+            "50% refund"
+          ],
+          [
+            "Within one week of the tour",
+            "No refund (0%)"
+          ]
+        ]
+      }
+    },
+    "sri-lanka-7-day-mid-round-tour": {
+      "country": "Sri Lanka",
+      "region": "Asia",
+      "rating": null,
+      "reviewCount": 0,
+      "private": true,
+      "duration": 7,
+      "nights": 6,
+      "was": 0,
+      "start": "Airport pickup",
+      "end": "Airport drop-off",
+      "group": "Private tour",
+      "minAge": null,
+      "physical": null,
+      "photos": 4,
+      "tags": [
+        "sri lanka",
+        "culture",
+        "beach",
+        "tea",
+        "trains",
+        "history",
+        "private",
+        "sigiriya",
+        "kandy",
+        "ella",
+        "galle"
+      ],
+      "headline": "One week around the island with your own Travel Buddy",
+      "intro": "We are not just a travel company. We are your Travel Buddy in Sri Lanka. We travel with you, support you, and make your journey comfortable, memorable and truly unforgettable.",
+      "more": "Seven days and six nights take you from Sigiriya and Kandy through the tea country of Nuwara Eliya and Ella to the southern coast at Galle. Optional experiences are chosen with your Travel Buddy each day, depending on how everyone feels.",
+      "why": [
+        "Sunrise from Pidurangala, then the Sigiriya Rock climb.",
+        "The Dambulla Cave Temple and a Matale spice garden on the way to Kandy.",
+        "The Temple of the Tooth Relic and the cool hill country around Nuwara Eliya.",
+        "Nine Arch Bridge and Little Adam’s Peak as optional stops in Ella.",
+        "Ravana Falls and the southern coast, ending with a walk around Galle Fort.",
+        "Your Travel Buddy beside you from the airport to departure."
+      ],
+      "buddy": {
+        "title": "Who is your Travel Buddy?",
+        "lead": "More than a driver. More than a guide. Your Travel Buddy is your friend, planner and companion for the whole adventure, the person who makes everything simple so you can focus on the thrill, the views and the people you are with.",
+        "items": [
+          [
+            "pin",
+            "Travels with you all the way",
+            "Your Travel Buddy is with you from the airport to departure, in the vehicle and at every stop."
+          ],
+          [
+            "route",
+            "Plans the adventure with you",
+            "Chooses optional activities with you each day, based on weather, energy and your wishes."
+          ],
+          [
+            "bag",
+            "Takes care of the details",
+            "Helps with activity bookings, timings and coordination with local operators."
+          ],
+          [
+            "globe",
+            "A friend who knows the island",
+            "Shares local stories, food, culture and hidden spots along the way."
+          ],
+          [
+            "spark",
+            "Captures your story",
+            "Records the highlights of your trip for your journey short movie."
+          ],
+          [
+            "chat",
+            "Always a message away",
+            "Support throughout the tour, including on WhatsApp."
+          ]
+        ]
+      },
+      "optional": [
+        "Thalkote kayaking",
+        "Village tour",
+        "Matale Muthumari Amman Kovil",
+        "Cultural Show",
+        "Kandy night walk",
+        "Peradeniya Royal Botanical Garden",
+        "Labookellie Tea Estate",
+        "Gregory Park / Victoria Park",
+        "Hakgala Garden",
+        "Nine Arch Bridge",
+        "Little Adam’s Peak",
+        "Kai Beach, Mirissa",
+        "Coconut Tree Hill",
+        "Stilt fishing",
+        "Natural turtle watching",
+        "Hikkaduwa turtle watching"
+      ],
+      "notIncluded": [
+        "Ticket prices and entrance tickets",
+        "Optional activity fees (kayaking, balloon, paragliding, diving, etc.)",
+        "Lunch and extra meals",
+        "Air tickets",
+        "All other expenses not mentioned in the inclusions"
+      ],
+      "contact": {
+        "whatsapp": "074 2756842",
+        "wa": "94742756842",
+        "email": "triplvoyage@gmail.com",
+        "site": "triplvoyage.com",
+        "social": "tripl.voyage"
+      },
+      "give": "We do not just take you to places — we create experiences that stay with you.",
+      "know": [
+        [
+          "Is this trip right for you?",
+          [
+            "Optional items depend on how everyone feels. Your Travel Buddy will check with you each day and adjust the plan so that the journey always stays relaxed.",
+            "Day 1 is a full rest day after the flight. Day 2 starts before dawn for the Pidurangala sunrise hike."
+          ]
+        ],
+        [
+          "What’s covered",
+          [
+            "Only the items listed under “Included” are covered. Everything else is not included, including entrance tickets, optional activity fees, lunch and extra meals, and air tickets."
+          ]
+        ],
+        [
+          "Payment",
+          [
+            "30% advance payment is required to confirm the booking.",
+            "The balance can be paid before the start of the tour."
+          ]
+        ],
+        [
+          "Cancellation policy",
+          [
+            "One month before the tour: 100% refund.",
+            "Three weeks before the tour: 75% refund.",
+            "Two weeks before the tour: 50% refund.",
+            "Within one week of the tour: no refund (0%)."
+          ]
+        ],
+        [
+          "Contact your Travel Buddy team",
+          [
+            "WhatsApp: 074 2756842",
+            "Email: triplvoyage@gmail.com",
+            "Website: triplvoyage.com",
+            "Instagram & Facebook: tripl.voyage"
+          ]
+        ]
+      ],
+      "slug": "sri-lanka-7-day-mid-round-tour",
+      "tabs": "only new",
+      "code": "7/RND/N",
+      "title": "Sri Lanka 7-Day Mid Round Tour",
+      "cardTitle": "The island in a week",
+      "from": 1150,
+      "style": "Mid Round Tour",
+      "theme": "Culture, tea & coast",
+      "tier": "Private tour",
+      "stays": "3-star hotels",
+      "priceLabel": "Package price",
+      "scene": "beach",
+      "itinerary": [
+        [
+          "Arrival & Rest in Sigiriya",
+          "Ayubowan, and welcome to Sri Lanka! Your Tripl Travel Buddy greets you at the airport and drives you to Sigiriya in a luxury vehicle. Check in, freshen up and enjoy a full rest day to recover from the flight and get ready for the adventures ahead.",
+          "3-star, Sigiriya",
+          "Airport → Sigiriya",
+          [
+            [
+              "Airport pickup & drive to Sigiriya",
+              "A smooth, comfortable transfer from the airport to your hotel in the cultural triangle.",
+              false
+            ],
+            [
+              "Rest day at the hotel",
+              "No plans, no schedule, just a relaxed day to settle in.",
+              false
+            ]
+          ]
+        ],
+        [
+          "Sigiriya Adventure Day",
+          "Start before dawn with a sunrise hike up Pidurangala, then climb the legendary Sigiriya Rock, the ancient “Lion Rock” fortress. If energy allows, add a kayaking trip at Thalkote and a village tour to see rural Sri Lankan life up close.",
+          "3-star, Sigiriya",
+          "Sigiriya",
+          [
+            [
+              "Sunrise at Pidurangala",
+              "An early morning climb to a rock-top viewpoint with sunrise views across the plains and a view of Sigiriya Rock.",
+              false
+            ],
+            [
+              "Sigiriya Rock climb",
+              "Climb the 5th-century rock fortress, a UNESCO World Heritage Site, to the summit and its ruined palace.",
+              false
+            ],
+            [
+              "Thalkote kayaking",
+              "A peaceful paddle across the water, surrounded by nature.",
+              true
+            ],
+            [
+              "Village tour",
+              "Meet local families and experience village life, traditional food and the countryside.",
+              true
+            ]
+          ]
+        ],
+        [
+          "Sigiriya to Kandy",
+          "We head south via the Dambulla Cave Temple, a sacred site of painted caves and golden Buddha statues, then stop at a Matale spice garden. After arriving in Kandy, you can add the colourful Muthumari Amman Kovil in Matale, an evening cultural show and a Kandy night walk.",
+          "3-star, Kandy",
+          "Sigiriya → Dambulla → Matale → Kandy",
+          [
+            [
+              "Dambulla Temple",
+              "A famous cave temple complex with centuries-old murals and many Buddha statues.",
+              false
+            ],
+            [
+              "Matale Spice Gardens",
+              "Walk through a spice garden and learn how cinnamon, cardamom, pepper and herbs are grown and used.",
+              false
+            ],
+            [
+              "Matale Muthumari Amman Kovil",
+              "A brightly painted Hindu temple known for its detailed and colourful gopuram tower.",
+              true
+            ],
+            [
+              "Cultural Show",
+              "An evening of traditional Kandyan drumming, dance and costume.",
+              true
+            ],
+            [
+              "Kandy night walk",
+              "A relaxed evening stroll around the lake and town centre.",
+              true
+            ]
+          ]
+        ],
+        [
+          "Kandy to Nuwara Eliya",
+          "Begin the morning at the Temple of the Tooth Relic and a gem museum, then climb into the cool hill country. On the way, enjoy the waterfall at Ramboda and, if you wish, stop at a botanical garden and a working tea estate before arriving in Nuwara Eliya for the night.",
+          "3-star, Nuwara Eliya",
+          "Kandy → Nuwara Eliya",
+          [
+            [
+              "Temple of the Tooth Relic",
+              "One of Sri Lanka’s most sacred Buddhist sites, in the UNESCO World Heritage city of Kandy.",
+              false
+            ],
+            [
+              "Gem museum",
+              "Discover how Sri Lanka’s precious gems are mined, cut and polished.",
+              false
+            ],
+            [
+              "Peradeniya Royal Botanical Garden",
+              "Spacious gardens known for their orchids, palm avenues and giant trees.",
+              true
+            ],
+            [
+              "Ramboda Falls",
+              "A beautiful waterfall beside the road, great for photographs.",
+              false
+            ],
+            [
+              "Labookellie Tea Estate",
+              "Walk among the tea bushes and see how the leaf becomes a cup of Ceylon tea.",
+              true
+            ]
+          ]
+        ],
+        [
+          "Nuwara Eliya to Ella",
+          "Explore “Little England” in the morning, with its colonial-era parks and the Old Post Office, and visit the Seetha Amman Temple linked to the Ramayana story. Then take one of the most scenic drives in Sri Lanka down to Ella, with optional views at Nine Arch Bridge and Little Adam’s Peak and a relaxed evening in town.",
+          "3-star, Ella",
+          "Nuwara Eliya → Ella",
+          [
+            [
+              "Gregory Park / Victoria Park",
+              "Nuwara Eliya’s well-kept gardens, popular for flowers and birdlife.",
+              true
+            ],
+            [
+              "Hakgala Garden",
+              "A high-altitude botanical garden beneath the Hakgala rock.",
+              true
+            ],
+            [
+              "Old Post Office",
+              "A charming red-brick colonial-style building, a landmark of Nuwara Eliya.",
+              false
+            ],
+            [
+              "Seetha Amman Temple",
+              "A colourful Hindu temple associated with the Ramayana legend.",
+              false
+            ],
+            [
+              "Nine Arch Bridge",
+              "A famous colonial-era stone railway bridge surrounded by jungle.",
+              true
+            ],
+            [
+              "Little Adam’s Peak",
+              "An easy hike with wide views over Ella Gap.",
+              true
+            ],
+            [
+              "Ella night walk",
+              "Cafes, small shops and a lively but relaxed main street.",
+              false
+            ]
+          ]
+        ],
+        [
+          "Ella to Galle",
+          "Leave the hills behind, stopping at the powerful Ravana Falls before driving to the southern coast. Along the coast, choose from optional stops including Kai Beach in Mirissa, Coconut Tree Hill, stilt fishermen and a natural turtle watching spot, then end the day with a walk around Galle Fort.",
+          "3-star, Galle",
+          "Ella → Galle",
+          [
+            [
+              "Ravana Falls",
+              "A wide waterfall by the roadside, linked to the legend of King Ravana.",
+              false
+            ],
+            [
+              "Kai Beach, Mirissa",
+              "A relaxed beach stop on the southern coast.",
+              true
+            ],
+            [
+              "Coconut Tree Hill",
+              "A famous hilltop of coconut palms above the ocean, a favourite spot for photographs.",
+              true
+            ],
+            [
+              "Stilt fishing",
+              "Watch fishermen balance on wooden poles above the surf.",
+              true
+            ],
+            [
+              "Natural turtle watching",
+              "See sea turtles in their natural coastal habitat.",
+              true
+            ],
+            [
+              "Galle Fort night walk",
+              "Stroll the cobbled streets, lighthouse and ramparts of this UNESCO World Heritage fort in the evening.",
+              false
+            ]
+          ]
+        ],
+        [
+          "Turtles & Departure",
+          "On your final day, enjoy a relaxed morning in Galle with an optional visit to see sea turtles at Hikkaduwa. Then rest, relax and travel to the airport with plenty of time, with your Travel Buddy beside you until you leave.",
+          "",
+          "Galle → Hikkaduwa → Airport",
+          [
+            [
+              "Hikkaduwa turtle watching",
+              "See sea turtles at one of the island’s best-known turtle spots.",
+              true
+            ],
+            [
+              "Rest and departure",
+              "A slow final morning, then a comfortable transfer to the airport.",
+              false
+            ]
+          ]
+        ]
+      ],
+      "included": {
+        "accommodation": [
+          "3-star hotel stay, bed and breakfast (6 nights)"
+        ],
+        "transport": [
+          "Comfortable vehicle with driver"
+        ],
+        "services": [
+          "Travel Buddy – virtual"
+        ],
+        "destinations": [
+          "Sigiriya",
+          "Dambulla",
+          "Matale",
+          "Kandy",
+          "Nuwara Eliya",
+          "Ella",
+          "Galle",
+          "Hikkaduwa"
+        ]
+      },
+      "pricing": {
+        "label": "Total package price",
+        "note": "A journey designed around you",
+        "advance": "30% advance payment is required to confirm the booking. The balance can be paid before the start of the tour.",
+        "cancel": [
+          [
+            "One month before the tour",
+            "100% refund"
+          ],
+          [
+            "Three weeks before the tour",
+            "75% refund"
+          ],
+          [
+            "Two weeks before the tour",
+            "50% refund"
+          ],
+          [
+            "Within one week of the tour",
+            "No refund (0%)"
+          ]
+        ]
+      }
+    }
+  },
+  "ORDER": [
+    "sri-lanka-vip-round-tour",
+    "sri-lanka-14-day-round-tour",
+    "sri-lanka-12-day-adventure-journey",
+    "sri-lanka-7-day-vip-round-tour",
+    "sri-lanka-7-day-mid-round-tour"
+  ]
+}
